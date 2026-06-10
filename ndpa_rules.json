@@ -1,0 +1,62 @@
+{
+    "t1566": {
+        "threat_type": "Phishing (Initial Access)",
+        "ndpa_violation": "Section 24 (Prevention of Unauthorized Access)",
+        "required_control": "Preventative: Enforce Email Filtering, DMARC, and Security Awareness Training. Reactive: Quarantine malicious emails and force password resets."
+    },
+    "t1078": {
+        "threat_type": "Valid Accounts (Credential Theft)",
+        "ndpa_violation": "Section 24 (Prevention of Unauthorized Access)",
+        "required_control": "Preventative: Enforce strict IAM and Multi-Factor Authentication (MFA). Reactive: Revoke active session tokens and audit recent access logs."
+    },
+    "t1190": {
+        "threat_type": "Exploit Public-Facing Application",
+        "ndpa_violation": "Section 39 (Security of Processing)",
+        "required_control": "Preventative: Deploy Web Application Firewalls (WAF) and execute continuous vulnerability patching. Reactive: Take vulnerable services offline."
+    },
+    "t1059": {
+        "threat_type": "Command & Scripting Interpreter (Malicious Scripts)",
+        "ndpa_violation": "Section 39 (Failure to protect against Malicious Code)",
+        "required_control": "Preventative: Restrict PowerShell execution and implement Application Whitelisting. Reactive: EDR automated isolation of the executing host."
+    },
+    "t1562": {
+        "threat_type": "Impair Defenses (Antivirus Disablement)",
+        "ndpa_violation": "Section 39 (Failure to ensure Ongoing Confidentiality)",
+        "required_control": "Preventative: Enable Tamper Protection on all security agents and restrict local admin rights. Reactive: Automatically re-deploy missing agents."
+    },
+    "t1003": {
+        "threat_type": "OS Credential Dumping",
+        "ndpa_violation": "Section 24 (Integrity and Confidentiality of Personal Data)",
+        "required_control": "Preventative: Implement Windows Credential Guard and restrict LSASS memory. Reactive: Isolate endpoint and reset domain admin passwords."
+    },
+    "t1071": {
+        "threat_type": "Application Layer Protocol (Command & Control / C2)",
+        "ndpa_violation": "Section 39 (Security of Processing - Network Monitoring)",
+        "required_control": "Preventative: Deploy Network Intrusion Detection (NIDS) and strict DNS filtering. Reactive: Block malicious C2 IP addresses at the perimeter firewall."
+    },
+    "t1098": {
+        "threat_type": "Account Manipulation (Privilege Escalation)",
+        "ndpa_violation": "Section 24 (Prevention of Unauthorized Access)",
+        "required_control": "Preventative: Deploy Privileged Access Management (PAM) and monitor Active Directory. Reactive: Suspend modified accounts and trigger SOC audit."
+    },
+    "t1048": {
+        "threat_type": "Exfiltration Over Alternative Protocol (Data Theft)",
+        "ndpa_violation": "Section 24 (Security) & Section 40 (Breach Notification)",
+        "required_control": "Preventative: Deploy Data Loss Prevention (DLP) and strict egress firewall filtering. Reactive: Trigger 72-Hour NDPC Notification and block IP traffic."
+    },
+    "t1567": {
+        "threat_type": "Exfiltration Over Web Service (Cloud Theft)",
+        "ndpa_violation": "Section 40 (Data Breach Notification)",
+        "required_control": "Preventative: Block unauthorized Cloud Storage via CASB and restrict API keys. Reactive: Revoke compromised API keys and notify affected data subjects."
+    },
+    "t1486": {
+        "threat_type": "Data Encrypted for Impact (Ransomware)",
+        "ndpa_violation": "Section 39 (Failure to ensure Availability and Resilience)",
+        "required_control": "Preventative: Implement Network Segmentation and Anti-Ransomware heuristic scanning. Reactive: Trigger automated host isolation and failover to Backups."
+    },
+    "t1490": {
+        "threat_type": "Inhibit System Recovery (Backup Deletion)",
+        "ndpa_violation": "Section 39 (Failure to restore availability in a timely manner)",
+        "required_control": "Preventative: Isolate backup environments and enforce offline/air-gapped storage. Reactive: Restore from offline media and rebuild compromised hosts."
+    }
+}

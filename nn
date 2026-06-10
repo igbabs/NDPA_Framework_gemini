@@ -1,0 +1,109 @@
+import streamlit as st
+import json
+from OTXv2 import OTXv2
+from datetime import datetime, timedelta
+
+# --- CONFIGURATION ---
+st.set_page_config(page_title="NDPA Compliance Dashboard", layout="wide", page_icon="🛡️")
+
+# Insert your actual AlienVault API key here
+API_KEY = '9b4e2e1252176a69d3e298a36697d81642381c793d4bc8bdd31046d59d57acde'
+OTX_SERVER = 'https://otx.alienvault.com/'
+
+# --- THE FALLBACK DICTIONARY ---
+fallback_mapping = {
+    "ransomware": "t1486", 
+    "wiper": "t1485", 
+    "phishing": "t1566",
+    "credential theft": "t1078", 
+    "data theft": "t1048", 
+    "exfiltration": "t1048",
+    "rat": "t1071",           # Locked to Command & Control (C2)
+    "backdoor": "t1071",      # Locked to Command & Control (C2)
+    "c2": "t1071",
+    "botnet": "t1071"
+}
+
+# --- DATA INGESTION FUNCTION ---
+@st.cache_data(ttl=10) # Caches data for only 10 seconds now
+def fetch_latest_threat():
+    otx = OTXv2(API_KEY, server=OTX_SERVER)
+    seven_days_ago = (datetime.now() - timedelta(days=7)).isoformat()
+    pulses = otx.getsince(seven_days_ago, limit=1)
+    return pulses[0] if pulses else None
+
+# --- UI LAYOUT & LOGIC ---
+st.title("🛡️ NDPA Automated Compliance Framework")
+st.markdown("### Real-time Threat-to-Compliance Mapping Engine")
+st.divider()
+
+# Load the Legal Rulebook
+try:
+    with open('ndpa_rules.json', 'r') as f:
+        ndpa_rules = json.load(f)
+except FileNotFoundError:
+    st.error("Error: 'ndpa_rules.json' not found. Please ensure your rulebook is in the folder.")
+    st.stop()
+
+# --- THE FIX: SESSION STATE ---
+# We create a memory bank so Streamlit doesn't forget the threat data when you click a toggle
+if 'current_threat' not in st.session_state:
+    st.session_state.current_threat = None
+
+# 1. The Interactive Trigger
+if st.button("🔄 Fetch Live Cyber Threat Feed", type="primary", use_container_width=True):
+    with st.spinner("Connecting to AlienVault OTX & Analyzing Telemetry..."):
+        # Save the fetched data into Streamlit's memory
+        st.session_state.current_threat = fetch_latest_threat()
+
+# 2. Render the Dashboard only if we have data in memory
+if st.session_state.current_threat:
+    pulse_data = st.session_state.current_threat
+    col1, col2 = st.columns(2)
+    
+    # LEFT COLUMN: Threat Data
+    with col1:
+        st.subheader("📡 Active Cyber Threat")
+        st.info(f"**Detected Threat:** {pulse_data.get('name')}")
+        
+        raw_tags = pulse_data.get('tags', [])
+        st.write("**Raw Tags Captured:**")
+        st.write(raw_tags)
+
+    # RIGHT COLUMN: Compliance Logic & Interactive Controls
+    with col2:
+        st.subheader("⚖️ Legal Compliance Engine")
+        violation_found = False
+        
+        for tag in raw_tags:
+            tag_lower = tag.lower()
+            
+            # --- APPLY THE FALLBACK INTERCEPTOR ---
+            if tag_lower in fallback_mapping:
+                tag_lower = fallback_mapping[tag_lower]
+            
+            # --- MAP TO NDPA RULES ---
+            if tag_lower in ndpa_rules:
+                violation_found = True
+                rule = ndpa_rules[tag_lower]
+                
+                st.error(f"⚠️ CRITICAL RISK: {rule['ndpa_violation']}")
+                st.write(f"**MITRE Behavior:** {tag_lower.upper()} - {rule['threat_type']}")
+                st.warning(f"**Required Control:** {rule['required_control']}")
+                
+                # --- INTERACTIVE SIMULATION TOGGLE ---
+                st.markdown("#### SOC State Verification")
+                toggle_text = f"Simulate: Is this control currently active in the network?"
+                
+                # The toggle now works perfectly because the threat data is saved in session_state!
+                control_active = st.toggle(toggle_text, key=tag_lower) 
+                
+                if control_active:
+                    st.success("✅ Verification Passed: Control is active. Organization remains compliant.")
+                else:
+                    st.error("❌ Verification Failed: Control missing. Organization is in breach of NDPA.")
+                
+                st.divider()
+                
+        if not violation_found:
+            st.success("✅ System Secure. No NDPA compliance gaps detected in the current threat feed.")

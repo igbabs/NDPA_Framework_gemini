@@ -1,0 +1,10 @@
+{
+    "name": "Simulated Threat: APT29 Cloud Data Exfiltration Campaign",
+    "tags": [
+        "data theft",
+        "t1048",
+        "apt29",
+        "t1567",
+        "finance data"
+    ]
+}

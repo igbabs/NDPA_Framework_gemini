@@ -1,0 +1,93 @@
+{
+    "id": "69dcfd5f0b3e3ab70a58831d",
+    "name": "A new Android RAT turning infected devices into potential residential proxy nodes",
+    "description": "Mirax is a newly identified Android Remote Access Trojan operating as Malware-as-a-Service, actively targeting European users, particularly in Spanish-speaking regions. Distributed through Meta advertisements and GitHub-hosted droppers, the malware has reached over 200,000 accounts. It employs sophisticated techniques including dynamically fetched HTML overlays, comprehensive keylogging, and remote device control capabilities. A distinctive feature is its integration of SOCKS5-based residential proxy functionality, transforming infected devices into proxy nodes that enable attackers to route traffic through legitimate residential IP addresses. This capability allows operators to bypass geolocation restrictions and evade fraud detection systems while conducting account takeovers and transaction fraud. The malware uses commercial-grade obfuscation through Golden Encryption and establishes persistence through Accessibility Service abuse.",
+    "author_name": "AlienVault",
+    "modified": "2026-04-13T14:32:18.673000",
+    "created": "2026-04-13T14:27:43.314000",
+    "revision": 2,
+    "tlp": "white",
+    "public": 1,
+    "adversary": "",
+    "indicators": [
+        {
+            "id": 4307509219,
+            "indicator": "http://ilovepng.info:8443/control",
+            "type": "URL",
+            "created": "2026-04-13T14:27:44",
+            "content": "",
+            "title": "",
+            "description": "",
+            "expiration": null,
+            "is_active": 1,
+            "role": null
+        },
+        {
+            "id": 4307509220,
+            "indicator": "http://ilovepng.info:8444/data",
+            "type": "URL",
+            "created": "2026-04-13T14:27:44",
+            "content": "",
+            "title": "",
+            "description": "",
+            "expiration": null,
+            "is_active": 1,
+            "role": null
+        },
+        {
+            "id": 4236960347,
+            "indicator": "descarga-smtr.net",
+            "type": "domain",
+            "created": "2026-04-13T14:27:44",
+            "content": "",
+            "title": "",
+            "description": "",
+            "expiration": null,
+            "is_active": 1,
+            "role": null
+        },
+        {
+            "id": 4239342347,
+            "indicator": "ilovepng.info",
+            "type": "domain",
+            "created": "2026-04-13T14:27:44",
+            "content": "",
+            "title": "",
+            "description": "",
+            "expiration": null,
+            "is_active": 1,
+            "role": null
+        }
+    ],
+    "tags": [
+        "mirax",
+        "spanish targets",
+        "teabot",
+        "albiriox",
+        "android",
+        "residential proxy",
+        "html overlay",
+        "banking trojan",
+        "socks5",
+        "meta advertisements",
+        "rat",
+        "T1486"
+    ],
+    "targeted_countries": [
+        "Spain"
+    ],
+    "malware_families": [
+        "Mirax",
+        "TeaBot",
+        "Albiriox"
+    ],
+    "attack_ids": [],
+    "references": [
+        "https://www.cleafy.com/cleafy-labs/mirax-a-new-android-rat-turning-infected-devices-into-potential-residential-proxy-nodes"
+    ],
+    "industries": [
+        "Finance"
+    ],
+    "extract_source": [],
+    "more_indicators": false
+}

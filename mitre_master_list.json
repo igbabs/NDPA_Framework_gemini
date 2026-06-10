@@ -1,0 +1,3434 @@
+{
+    "t1055.011": {
+        "name": "Extra Window Memory Injection",
+        "description": "Adversaries may inject malicious code into process via Extra Window Memory (EWM) in order to evade process-based defenses as well as possibly elevate privileges."
+    },
+    "t1053.005": {
+        "name": "Scheduled Task",
+        "description": "Adversaries may abuse the Windows Task Scheduler to perform task scheduling for initial or recurring execution of malicious code."
+    },
+    "t1205.002": {
+        "name": "Socket Filters",
+        "description": "Adversaries may attach filters to a network socket to monitor then activate backdoors used for persistence or command and control."
+    },
+    "t1066": {
+        "name": "Indicator Removal from Tools",
+        "description": "If a malicious tool is detected and quarantined or otherwise curtailed, an adversary may be able to determine why the malicious tool was detected (the indicator), modify the tool by removing the indicator, and use the updated version that is no longer detected by the target's defensive systems or subsequent targets that may use similar systems."
+    },
+    "t1560.001": {
+        "name": "Archive via Utility",
+        "description": "Adversaries may use utilities to compress and/or encrypt collected data prior to exfiltration."
+    },
+    "t1021.005": {
+        "name": "VNC",
+        "description": "Adversaries may use [Valid Accounts](https://attack."
+    },
+    "t1047": {
+        "name": "Windows Management Instrumentation",
+        "description": "Adversaries may abuse Windows Management Instrumentation (WMI) to execute malicious commands and payloads."
+    },
+    "t1687": {
+        "name": "Exploitation for Defense Impairment",
+        "description": "Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity."
+    },
+    "t1156": {
+        "name": "Malicious Shell Modification",
+        "description": "Adversaries may establish persistence through executing malicious commands triggered by a user\u2019s shell."
+    },
+    "t1113": {
+        "name": "Screen Capture",
+        "description": "Adversaries may attempt to take screen captures of the desktop to gather information over the course of an operation."
+    },
+    "t1027.011": {
+        "name": "Fileless Storage",
+        "description": "Adversaries may store data in \"fileless\" formats to conceal malicious activity from defenses."
+    },
+    "t1067": {
+        "name": "Bootkit",
+        "description": "A bootkit is a malware variant that modifies the boot sectors of a hard drive, including the Master Boot Record (MBR) and Volume Boot Record (VBR)."
+    },
+    "t1037": {
+        "name": "Boot or Logon Initialization Scripts",
+        "description": "Adversaries may use scripts automatically executed at boot or logon initialization to establish persistence."
+    },
+    "t1557": {
+        "name": "Adversary-in-the-Middle",
+        "description": "Adversaries may attempt to position themselves between two or more networked devices using an adversary-in-the-middle (AiTM) technique to support follow-on behaviors such as [Network Sniffing](https://attack."
+    },
+    "t1033": {
+        "name": "System Owner/User Discovery",
+        "description": "Adversaries may attempt to identify the primary user, currently logged in user, set of users that commonly uses a system, or whether a user is actively using the system."
+    },
+    "t1583": {
+        "name": "Acquire Infrastructure",
+        "description": "Adversaries may buy, lease, rent, or obtain infrastructure that can be used during targeting."
+    },
+    "t1218.011": {
+        "name": "Rundll32",
+        "description": "Adversaries may abuse rundll32."
+    },
+    "t1613": {
+        "name": "Container and Resource Discovery",
+        "description": "Adversaries may attempt to discover containers and other resources that are available within a containers environment."
+    },
+    "t1583.007": {
+        "name": "Serverless",
+        "description": "Adversaries may purchase and configure serverless cloud infrastructure, such as Cloudflare Workers, AWS Lambda functions, or Google Apps Scripts, that can be used during targeting."
+    },
+    "t1143": {
+        "name": "Hidden Window",
+        "description": "Adversaries may implement hidden windows to conceal malicious activity from the plain sight of users."
+    },
+    "t1161": {
+        "name": "LC_LOAD_DYLIB Addition",
+        "description": "Mach-O binaries have a series of headers that are used to perform certain operations when a binary is loaded."
+    },
+    "t1132.001": {
+        "name": "Standard Encoding",
+        "description": "Adversaries may encode data with a standard data encoding system to make the content of command and control traffic more difficult to detect."
+    },
+    "t1027.009": {
+        "name": "Embedded Payloads",
+        "description": "Adversaries may embed payloads within other files to conceal malicious content from defenses."
+    },
+    "t1150": {
+        "name": "Plist Modification",
+        "description": "Property list (plist) files contain all of the information that macOS and OS X uses to configure applications and services."
+    },
+    "t1556.003": {
+        "name": "Pluggable Authentication Modules",
+        "description": "Adversaries may modify pluggable authentication modules (PAM) to access user credentials or enable otherwise unwarranted access to accounts."
+    },
+    "t1578.004": {
+        "name": "Revert Cloud Instance",
+        "description": "An adversary may revert changes made to a cloud instance after they have performed malicious activities in attempt to evade detection and remove evidence of their presence."
+    },
+    "t1148": {
+        "name": "HISTCONTROL",
+        "description": "The <code>HISTCONTROL</code> environment variable keeps track of what should be saved by the <code>history</code> command and eventually into the <code>~/."
+    },
+    "t1592": {
+        "name": "Gather Victim Host Information",
+        "description": "Adversaries may gather information about the victim's hosts that can be used during targeting."
+    },
+    "t1596.003": {
+        "name": "Digital Certificates",
+        "description": "Adversaries may search public digital certificate data for information about victims that can be used during targeting."
+    },
+    "t1056.001": {
+        "name": "Keylogging",
+        "description": "Adversaries may log user keystrokes to intercept credentials as the user types them."
+    },
+    "t1564.012": {
+        "name": "File/Path Exclusions",
+        "description": "Adversaries may attempt to hide their file-based artifacts by writing them to specific folders or file names excluded from antivirus (AV) scanning and other defensive capabilities."
+    },
+    "t1222.002": {
+        "name": "Linux and Mac Permissions",
+        "description": "Adversaries may modify file or directory permissions/attributes to evade access control lists (ACLs) and access protected files."
+    },
+    "t1110.001": {
+        "name": "Password Guessing",
+        "description": "Adversaries with no prior knowledge of legitimate credentials within the system or environment may guess passwords to attempt access to accounts."
+    },
+    "t1216.001": {
+        "name": "PubPrn",
+        "description": "Adversaries may use PubPrn to proxy execution of malicious remote files."
+    },
+    "t1597.002": {
+        "name": "Purchase Technical Data",
+        "description": "Adversaries may purchase technical information about victims that can be used during targeting."
+    },
+    "t1003": {
+        "name": "OS Credential Dumping",
+        "description": "Adversaries may attempt to dump credentials to obtain account login and credential material, normally in the form of a hash or a clear text password."
+    },
+    "t1129": {
+        "name": "Shared Modules",
+        "description": "Adversaries may execute malicious payloads via loading shared modules."
+    },
+    "t1602": {
+        "name": "Data from Configuration Repository",
+        "description": "Adversaries may collect data related to managed devices from configuration repositories."
+    },
+    "t1561.002": {
+        "name": "Disk Structure Wipe",
+        "description": "Adversaries may corrupt or wipe the disk data structures on a hard drive necessary to boot a system; targeting specific critical systems or in large numbers in a network to interrupt availability to system and network resources."
+    },
+    "t1498.001": {
+        "name": "Direct Network Flood",
+        "description": "Adversaries may attempt to cause a denial of service (DoS) by directly sending a high-volume of network traffic to a target."
+    },
+    "t1492": {
+        "name": "Stored Data Manipulation",
+        "description": "Adversaries may insert, delete, or manipulate data at rest in order to manipulate external outcomes or hide activity."
+    },
+    "t1574.007": {
+        "name": "Path Interception by PATH Environment Variable",
+        "description": "Adversaries may execute their own malicious payloads by hijacking environment variables used to load libraries."
+    },
+    "t1213.002": {
+        "name": "Sharepoint",
+        "description": "Adversaries may leverage the SharePoint repository as a source to mine valuable information."
+    },
+    "t1006": {
+        "name": "Direct Volume Access",
+        "description": "Adversaries may directly access a volume to bypass file access controls and file system monitoring."
+    },
+    "t1044": {
+        "name": "File System Permissions Weakness",
+        "description": "Processes may automatically execute specific binaries as part of their functionality or to perform other actions."
+    },
+    "t1588.007": {
+        "name": "Artificial Intelligence",
+        "description": "Adversaries may obtain access to generative artificial intelligence tools, such as large language models (LLMs), to aid various techniques during targeting."
+    },
+    "t1666": {
+        "name": "Modify Cloud Resource Hierarchy",
+        "description": "Adversaries may attempt to modify hierarchical structures in infrastructure-as-a-service (IaaS) environments in order to evade defenses."
+    },
+    "t1564.008": {
+        "name": "Email Hiding Rules",
+        "description": "Adversaries may use email rules to hide inbound emails in a compromised user's mailbox."
+    },
+    "t1491.002": {
+        "name": "External Defacement",
+        "description": "An adversary may deface systems external to an organization in an attempt to deliver messaging, intimidate, or otherwise mislead an organization or users."
+    },
+    "t1027.013": {
+        "name": "Encrypted/Encoded File",
+        "description": "Adversaries may encrypt or encode files to obfuscate strings, bytes, and other specific patterns to impede detection."
+    },
+    "t1171": {
+        "name": "LLMNR/NBT-NS Poisoning and Relay",
+        "description": "Link-Local Multicast Name Resolution (LLMNR) and NetBIOS Name Service (NBT-NS) are Microsoft Windows components that serve as alternate methods of host identification."
+    },
+    "t1590.005": {
+        "name": "IP Addresses",
+        "description": "Adversaries may gather the victim's IP addresses that can be used during targeting."
+    },
+    "t1499.001": {
+        "name": "OS Exhaustion Flood",
+        "description": "Adversaries may launch a denial of service (DoS) attack targeting an endpoint's operating system (OS)."
+    },
+    "t1014": {
+        "name": "Rootkit",
+        "description": "Adversaries may use rootkits to hide the presence of programs, files, network connections, services, drivers, and other system components."
+    },
+    "t1546.013": {
+        "name": "PowerShell Profile",
+        "description": "Adversaries may gain persistence and elevate privileges by executing malicious content triggered by PowerShell profiles."
+    },
+    "t1059.007": {
+        "name": "JavaScript",
+        "description": "Adversaries may abuse various implementations of JavaScript for execution."
+    },
+    "t1685.003": {
+        "name": "Modify or Spoof Tool UI",
+        "description": "Adversaries may spoof or manipulate security tool user interfaces (UIs) to falsely indicate tools are functioning normally and delay detection and response."
+    },
+    "t1590.002": {
+        "name": "DNS",
+        "description": "Adversaries may gather information about the victim's DNS that can be used during targeting."
+    },
+    "t1501": {
+        "name": "Systemd Service",
+        "description": "Systemd services can be used to establish persistence on a Linux system."
+    },
+    "t1485.001": {
+        "name": "Lifecycle-Triggered Deletion",
+        "description": "Adversaries may modify the lifecycle policies of a cloud storage bucket to destroy all objects stored within."
+    },
+    "t1514": {
+        "name": "Elevated Execution with Prompt",
+        "description": "Adversaries may leverage the AuthorizationExecuteWithPrivileges API to escalate privileges by prompting the user for credentials."
+    },
+    "t1123": {
+        "name": "Audio Capture",
+        "description": "An adversary can leverage a computer's peripheral devices (e."
+    },
+    "t1543": {
+        "name": "Create or Modify System Process",
+        "description": "Adversaries may create or modify system-level processes to repeatedly execute malicious payloads as part of persistence."
+    },
+    "t1133": {
+        "name": "External Remote Services",
+        "description": "Adversaries may leverage external-facing remote services to initially access and/or persist within a network."
+    },
+    "t1109": {
+        "name": "Component Firmware",
+        "description": "Some adversaries may employ sophisticated means to compromise computer components and install malicious firmware that will execute adversary code outside of the operating system and main system firmware or BIOS."
+    },
+    "t1546.006": {
+        "name": "LC_LOAD_DYLIB Addition",
+        "description": "Adversaries may establish persistence by executing malicious content triggered by the execution of tainted binaries."
+    },
+    "t1539": {
+        "name": "Steal Web Session Cookie",
+        "description": "An adversary may steal web application or service session cookies and use them to gain access to web applications or Internet services as an authenticated user without needing credentials."
+    },
+    "t1053.007": {
+        "name": "Container Orchestration Job",
+        "description": "Adversaries may abuse task scheduling functionality provided by container orchestration tools such as Kubernetes to schedule deployment of containers configured to execute malicious code."
+    },
+    "t1568.002": {
+        "name": "Domain Generation Algorithms",
+        "description": "Adversaries may make use of Domain Generation Algorithms (DGAs) to dynamically identify a destination domain for command and control traffic rather than relying on a list of static IP addresses or domains."
+    },
+    "t1036.007": {
+        "name": "Double File Extension",
+        "description": "Adversaries may abuse a double extension in the filename as a means of masquerading the true file type."
+    },
+    "t1548.002": {
+        "name": "Bypass User Account Control",
+        "description": "Adversaries may bypass UAC mechanisms to elevate process privileges on system."
+    },
+    "t1099": {
+        "name": "Timestomp",
+        "description": "Adversaries may take actions to hide the deployment of new, or modification of existing files to obfuscate their activities."
+    },
+    "t1496.003": {
+        "name": "SMS Pumping",
+        "description": "Adversaries may leverage messaging services for SMS pumping, which may impact system and/or hosted service availability."
+    },
+    "t1016.001": {
+        "name": "Internet Connection Discovery",
+        "description": "Adversaries may check for Internet connectivity on compromised systems."
+    },
+    "t1548.003": {
+        "name": "Sudo and Sudo Caching",
+        "description": "Adversaries may perform sudo caching and/or use the sudoers file to elevate privileges."
+    },
+    "t1685.001": {
+        "name": "Disable or Modify Windows Event Log",
+        "description": "Adversaries may disable or modify the Windows Event Log to limit data that can be leveraged for detections and audits."
+    },
+    "t1682": {
+        "name": "Query Public AI Services",
+        "description": "Adversaries may query publicly accessible artificial intelligence (AI) services, such as large language models (LLMs), to support targeting and operations."
+    },
+    "t1560.003": {
+        "name": "Archive via Custom Method",
+        "description": "An adversary may compress or encrypt data that is collected prior to exfiltration using a custom method."
+    },
+    "t1578": {
+        "name": "Modify Cloud Compute Infrastructure",
+        "description": "An adversary may attempt to modify a cloud account's compute service infrastructure to evade defenses."
+    },
+    "t1584.008": {
+        "name": "Network Devices",
+        "description": "Adversaries may compromise third-party network devices that can be used during targeting."
+    },
+    "t1583.008": {
+        "name": "Malvertising",
+        "description": "Adversaries may purchase online advertisements that can be abused to distribute malware to victims."
+    },
+    "t1069": {
+        "name": "Permission Groups Discovery",
+        "description": "Adversaries may attempt to discover group and permission settings."
+    },
+    "t1114": {
+        "name": "Email Collection",
+        "description": "Adversaries may target user email to collect sensitive information."
+    },
+    "t1003.002": {
+        "name": "Security Account Manager",
+        "description": "Adversaries may attempt to extract credential material from the Security Account Manager (SAM) database either through in-memory techniques or through the Windows Registry where the SAM database is stored."
+    },
+    "t1596.002": {
+        "name": "WHOIS",
+        "description": "Adversaries may search public WHOIS data for information about victims that can be used during targeting."
+    },
+    "t1542.001": {
+        "name": "System Firmware",
+        "description": "Adversaries may modify system firmware to persist on systems."
+    },
+    "t1594": {
+        "name": "Search Victim-Owned Websites",
+        "description": "Adversaries may search websites owned by the victim for information that can be used during targeting."
+    },
+    "t1069.003": {
+        "name": "Cloud Groups",
+        "description": "Adversaries may attempt to find cloud groups and permission settings."
+    },
+    "t1574.011": {
+        "name": "Services Registry Permissions Weakness",
+        "description": "Adversaries may execute their own malicious payloads by hijacking the Registry entries used by services."
+    },
+    "t1596.001": {
+        "name": "DNS/Passive DNS",
+        "description": "Adversaries may search DNS data for information about victims that can be used during targeting."
+    },
+    "t1499.003": {
+        "name": "Application Exhaustion Flood",
+        "description": "Adversaries may target resource intensive features of applications to cause a denial of service (DoS), denying availability to those applications."
+    },
+    "t1163": {
+        "name": "Rc.common",
+        "description": "During the boot process, macOS executes <code>source /etc/rc."
+    },
+    "t1195.001": {
+        "name": "Compromise Software Dependencies and Development Tools",
+        "description": "Adversaries may manipulate software dependencies and development tools prior to receipt by a final consumer for the purpose of data or system compromise."
+    },
+    "t1588.004": {
+        "name": "Digital Certificates",
+        "description": "Adversaries may buy and/or steal SSL/TLS certificates that can be used during targeting."
+    },
+    "t1583.002": {
+        "name": "DNS Server",
+        "description": "Adversaries may set up their own Domain Name System (DNS) servers that can be used during targeting."
+    },
+    "t1561": {
+        "name": "Disk Wipe",
+        "description": "Adversaries may wipe or corrupt raw disk data on specific systems or in large numbers in a network to interrupt availability to system and network resources."
+    },
+    "t1071.004": {
+        "name": "DNS",
+        "description": "Adversaries may communicate using the Domain Name System (DNS) application layer protocol to avoid detection/network filtering by blending in with existing traffic."
+    },
+    "t1552.005": {
+        "name": "Cloud Instance Metadata API",
+        "description": "Adversaries may attempt to access the Cloud Instance Metadata API to collect credentials and other sensitive data."
+    },
+    "t1555.002": {
+        "name": "Securityd Memory",
+        "description": "An adversary with root access may gather credentials by reading `securityd`\u2019s memory."
+    },
+    "t1615": {
+        "name": "Group Policy Discovery",
+        "description": "Adversaries may gather information on Group Policy settings to identify paths for privilege escalation, security measures applied within a domain, and to discover patterns in domain objects that can be manipulated or used to blend in the environment."
+    },
+    "t1542.003": {
+        "name": "Bootkit",
+        "description": "Adversaries may use bootkits to persist on systems."
+    },
+    "t1025": {
+        "name": "Data from Removable Media",
+        "description": "Adversaries may search connected removable media on computers they have compromised to find files of interest."
+    },
+    "t1116": {
+        "name": "Code Signing",
+        "description": "Code signing provides a level of authenticity on a binary from the developer and a guarantee that the binary has not been tampered with."
+    },
+    "t1218.013": {
+        "name": "Mavinject",
+        "description": "Adversaries may abuse mavinject."
+    },
+    "t1522": {
+        "name": "Cloud Instance Metadata API",
+        "description": "Adversaries may attempt to access the Cloud Instance Metadata API to collect credentials and other sensitive data."
+    },
+    "t1093": {
+        "name": "Process Hollowing",
+        "description": "Process hollowing occurs when a process is created in a suspended state then its memory is unmapped and replaced with malicious code."
+    },
+    "t1074.001": {
+        "name": "Local Data Staging",
+        "description": "Adversaries may stage collected data in a central location or directory on the local system prior to Exfiltration."
+    },
+    "t1036.005": {
+        "name": "Match Legitimate Resource Name or Location",
+        "description": "Adversaries may match or approximate the name or location of legitimate files, Registry keys, or other resources when naming/placing them."
+    },
+    "t1172": {
+        "name": "Domain Fronting",
+        "description": "Domain fronting takes advantage of routing schemes in Content Delivery Networks (CDNs) and other services which host multiple domains to obfuscate the intended destination of HTTPS traffic or traffic tunneled through HTTPS."
+    },
+    "t1587.003": {
+        "name": "Digital Certificates",
+        "description": "Adversaries may create self-signed SSL/TLS certificates that can be used during targeting."
+    },
+    "t1565.001": {
+        "name": "Stored Data Manipulation",
+        "description": "Adversaries may insert, delete, or manipulate data at rest in order to influence external outcomes or hide activity, thus threatening the integrity of the data."
+    },
+    "t1110.002": {
+        "name": "Password Cracking",
+        "description": "Adversaries may use password cracking to attempt to recover usable credentials, such as plaintext passwords, when credential material such as password hashes are obtained."
+    },
+    "t1178": {
+        "name": "SID-History Injection",
+        "description": "The Windows security identifier (SID) is a unique value that identifies a user or group account."
+    },
+    "t1114.001": {
+        "name": "Local Email Collection",
+        "description": "Adversaries may target user email on local systems to collect sensitive information."
+    },
+    "t1555.001": {
+        "name": "Keychain",
+        "description": "Adversaries may acquire credentials from Keychain."
+    },
+    "t1547": {
+        "name": "Boot or Logon Autostart Execution",
+        "description": "Adversaries may configure system settings to automatically execute a program during system boot or logon to maintain persistence or gain higher-level privileges on compromised systems."
+    },
+    "t1003.004": {
+        "name": "LSA Secrets",
+        "description": "Adversaries with SYSTEM access to a host may attempt to access Local Security Authority (LSA) secrets, which can contain a variety of different credential materials, such as credentials for service accounts."
+    },
+    "t1013": {
+        "name": "Port Monitors",
+        "description": "A port monitor can be set through the  (Citation: AddMonitor) API call to set a DLL to be loaded at startup."
+    },
+    "t1600": {
+        "name": "Weaken Encryption",
+        "description": "Adversaries may compromise a network device\u2019s encryption capability in order to bypass encryption that would otherwise protect data communications."
+    },
+    "t1606.002": {
+        "name": "SAML Tokens",
+        "description": "An adversary may forge SAML tokens with any permissions claims and lifetimes if they possess a valid SAML token-signing certificate."
+    },
+    "t1192": {
+        "name": "Spearphishing Link",
+        "description": "Spearphishing with a link is a specific variant of spearphishing."
+    },
+    "t1036.008": {
+        "name": "Masquerade File Type",
+        "description": "Adversaries may masquerade malicious payloads as legitimate files through changes to the payload's formatting, including the file\u2019s signature, extension, icon, and contents."
+    },
+    "t1489": {
+        "name": "Service Stop",
+        "description": "Adversaries may stop or disable services on a system to render those services unavailable to legitimate users."
+    },
+    "t1587.001": {
+        "name": "Malware",
+        "description": "Adversaries may develop malware and malware components that can be used during targeting."
+    },
+    "t1121": {
+        "name": "Regsvcs/Regasm",
+        "description": "Regsvcs and Regasm are Windows command-line utilities that are used to register ."
+    },
+    "t1652": {
+        "name": "Device Driver Discovery",
+        "description": "Adversaries may attempt to enumerate local device drivers on a victim host."
+    },
+    "t1206": {
+        "name": "Sudo Caching",
+        "description": "The <code>sudo</code> command \"allows a system administrator to delegate authority to give certain users (or groups of users) the ability to run some (or all) commands as root or another user while providing an audit trail of the commands and their arguments."
+    },
+    "t1087.002": {
+        "name": "Domain Account",
+        "description": "Adversaries may attempt to get a listing of domain accounts."
+    },
+    "t1547.014": {
+        "name": "Active Setup",
+        "description": "Adversaries may achieve persistence by adding a Registry key to the Active Setup of the local machine."
+    },
+    "t1564": {
+        "name": "Hide Artifacts",
+        "description": "Adversaries may attempt to hide artifacts associated with their behaviors to evade detection."
+    },
+    "t1559.002": {
+        "name": "Dynamic Data Exchange",
+        "description": "Adversaries may use Windows Dynamic Data Exchange (DDE) to execute arbitrary commands."
+    },
+    "t1204.002": {
+        "name": "Malicious File",
+        "description": "An adversary may rely upon a user opening a malicious file in order to gain execution."
+    },
+    "t1591.003": {
+        "name": "Identify Business Tempo",
+        "description": "Adversaries may gather information about the victim's business tempo that can be used during targeting."
+    },
+    "t1685.004": {
+        "name": "Disable or Modify Linux Audit System Log",
+        "description": "Adversaries may disable or modify the Linux Audit system to hide malicious activity and avoid detection."
+    },
+    "t1063": {
+        "name": "Security Software Discovery",
+        "description": "Adversaries may attempt to get a listing of security software, configurations, defensive tools, and sensors that are installed on the system."
+    },
+    "t1071.005": {
+        "name": "Publish/Subscribe Protocols",
+        "description": "Adversaries may communicate using publish/subscribe (pub/sub) application layer protocols to avoid detection/network filtering by blending in with existing traffic."
+    },
+    "t1592.001": {
+        "name": "Hardware",
+        "description": "Adversaries may gather information about the victim's host hardware that can be used during targeting."
+    },
+    "t1080": {
+        "name": "Taint Shared Content",
+        "description": "\nAdversaries may deliver payloads to remote systems by adding content to shared storage locations, such as network drives or internal code repositories."
+    },
+    "t1484.002": {
+        "name": "Trust Modification",
+        "description": "Adversaries may add new domain trusts, modify the properties of existing domain trusts, or otherwise change the configuration of trust relationships between domains and tenants to evade defenses and/or elevate privileges."
+    },
+    "t1213.006": {
+        "name": "Databases",
+        "description": "Adversaries may leverage databases to mine valuable information."
+    },
+    "t1573.001": {
+        "name": "Symmetric Cryptography",
+        "description": "Adversaries may employ a known symmetric encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol."
+    },
+    "t1087.001": {
+        "name": "Local Account",
+        "description": "Adversaries may attempt to get a listing of local system accounts."
+    },
+    "t1167": {
+        "name": "Securityd Memory",
+        "description": "In OS X prior to El Capitan, users with root access can read plaintext keychain passwords of logged-in users because Apple\u2019s keychain implementation allows these credentials to be cached so that users are not repeatedly prompted for passwords."
+    },
+    "t1586.001": {
+        "name": "Social Media Accounts",
+        "description": "Adversaries may compromise social media accounts that can be used during targeting."
+    },
+    "t1176.001": {
+        "name": "Browser Extensions",
+        "description": "Adversaries may abuse internet browser extensions to establish persistent access to victim systems."
+    },
+    "t1527": {
+        "name": "Application Access Token",
+        "description": "Adversaries may use application access tokens to bypass the typical authentication process and access restricted accounts, information, or services on remote systems."
+    },
+    "t1562.009": {
+        "name": "Safe Mode Boot",
+        "description": "Adversaries may abuse Windows safe mode to disable endpoint defenses."
+    },
+    "t1180": {
+        "name": "Screensaver",
+        "description": "Screensavers are programs that execute after a configurable time of user inactivity and consist of Portable Executable (PE) files with a ."
+    },
+    "t1542.005": {
+        "name": "TFTP Boot",
+        "description": "Adversaries may abuse netbooting to load an unauthorized network device operating system from a Trivial File Transfer Protocol (TFTP) server."
+    },
+    "t1686.003": {
+        "name": "Windows Host Firewall",
+        "description": "Adversaries may disable or modify the Windows host firewall to bypass controls limiting network usage."
+    },
+    "t1543.003": {
+        "name": "Windows Service",
+        "description": "Adversaries may create or modify Windows services to repeatedly execute malicious payloads as part of persistence."
+    },
+    "t1568.001": {
+        "name": "Fast Flux DNS",
+        "description": "Adversaries may use Fast Flux DNS to hide a command and control channel behind an array of rapidly changing IP addresses linked to a single domain resolution."
+    },
+    "t1497.001": {
+        "name": "System Checks",
+        "description": "Adversaries may employ various system checks to detect and avoid virtualization and analysis environments."
+    },
+    "t1053.003": {
+        "name": "Cron",
+        "description": "Adversaries may abuse the <code>cron</code> utility to perform task scheduling for initial or recurring execution of malicious code."
+    },
+    "t1069.002": {
+        "name": "Domain Groups",
+        "description": "Adversaries may attempt to find domain-level groups and permission settings."
+    },
+    "t1588.006": {
+        "name": "Vulnerabilities",
+        "description": "Adversaries may acquire information about vulnerabilities that can be used during targeting."
+    },
+    "t1566.002": {
+        "name": "Spearphishing Link",
+        "description": "Adversaries may send spearphishing emails with a malicious link in an attempt to gain access to victim systems."
+    },
+    "t1165": {
+        "name": "Startup Items",
+        "description": "Per Apple\u2019s documentation, startup items execute during the final phase of the boot process and contain shell scripts or other executable files along with configuration information used by the system to determine the execution order for all startup items (Citation: Startup Items)."
+    },
+    "t1070.002": {
+        "name": "Clear Linux or Mac System Logs",
+        "description": "Adversaries may clear system logs to hide evidence of an intrusion."
+    },
+    "t1499.004": {
+        "name": "Application or System Exploitation",
+        "description": "Adversaries may exploit software vulnerabilities that can cause an application or system to crash and deny availability to users."
+    },
+    "t1137": {
+        "name": "Office Application Startup",
+        "description": "Adversaries may leverage Microsoft Office-based applications for persistence between startups."
+    },
+    "t1218.004": {
+        "name": "InstallUtil",
+        "description": "Adversaries may use InstallUtil to proxy execution of code through a trusted Windows utility."
+    },
+    "t1598.003": {
+        "name": "Spearphishing Link",
+        "description": "Adversaries may send spearphishing messages with a malicious link to elicit sensitive information that can be used during targeting."
+    },
+    "t1021.004": {
+        "name": "SSH",
+        "description": "Adversaries may use [Valid Accounts](https://attack."
+    },
+    "t1098.003": {
+        "name": "Additional Cloud Roles",
+        "description": "An adversary may add additional roles or permissions to an adversary-controlled cloud account to maintain persistent access to a tenant."
+    },
+    "t1547.012": {
+        "name": "Print Processors",
+        "description": "Adversaries may abuse print processors to run malicious DLLs during system boot for persistence and/or privilege escalation."
+    },
+    "t1089": {
+        "name": "Disabling Security Tools",
+        "description": "Adversaries may disable security tools to avoid possible detection of their tools and activities."
+    },
+    "t1487": {
+        "name": "Disk Structure Wipe",
+        "description": "Adversaries may corrupt or wipe the disk data structures on hard drive necessary to boot systems; targeting specific critical systems as well as a large number of systems in a network to interrupt availability to system and network resources."
+    },
+    "t1566.001": {
+        "name": "Spearphishing Attachment",
+        "description": "Adversaries may send spearphishing emails with a malicious attachment in an attempt to gain access to victim systems."
+    },
+    "t1214": {
+        "name": "Credentials in Registry",
+        "description": "The Windows Registry stores configuration information that can be used by the system or other programs."
+    },
+    "t1027.008": {
+        "name": "Stripped Payloads",
+        "description": "Adversaries may attempt to make a payload difficult to analyze by removing symbols, strings, and other human readable information."
+    },
+    "t1559.001": {
+        "name": "Component Object Model",
+        "description": "Adversaries may use the Windows Component Object Model (COM) for local code execution."
+    },
+    "t1574.001": {
+        "name": "DLL",
+        "description": "Adversaries may abuse dynamic-link library files (DLLs) in order to achieve persistence, escalate privileges, and evade defenses."
+    },
+    "t1119": {
+        "name": "Automated Collection",
+        "description": "Once established within a system or network, an adversary may use automated techniques for collecting internal data."
+    },
+    "t1689": {
+        "name": "Downgrade Attack",
+        "description": "Adversaries may downgrade or use a version of system features that may be outdated, vulnerable, and/or does not support updated security controls."
+    },
+    "t1115": {
+        "name": "Clipboard Data",
+        "description": "Adversaries may collect data stored in the clipboard from users copying information within or between applications."
+    },
+    "t1003.007": {
+        "name": "Proc Filesystem",
+        "description": "Adversaries may gather credentials from the proc filesystem or `/proc`."
+    },
+    "t1583.005": {
+        "name": "Botnet",
+        "description": "Adversaries may buy, lease, or rent a network of compromised systems\u00a0that can be used during targeting."
+    },
+    "t1555.005": {
+        "name": "Password Managers",
+        "description": "Adversaries may acquire user credentials from third-party password managers."
+    },
+    "t1103": {
+        "name": "AppInit DLLs",
+        "description": "Dynamic-link libraries (DLLs) that are specified in the AppInit_DLLs value in the Registry keys <code>HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Windows</code> or <code>HKEY_LOCAL_MACHINE\\Software\\Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Windows</code> are loaded by user32."
+    },
+    "t1553.001": {
+        "name": "Gatekeeper Bypass",
+        "description": "Adversaries may modify file attributes and subvert Gatekeeper functionality to evade user prompts and execute untrusted programs."
+    },
+    "t1675": {
+        "name": "ESXi Administration Command",
+        "description": "Adversaries may abuse ESXi administration services to execute commands on guest machines hosted within an ESXi virtual environment."
+    },
+    "t1608.004": {
+        "name": "Drive-by Target",
+        "description": "Adversaries may prepare an operational environment to infect systems that visit a website over the normal course of browsing."
+    },
+    "t1007": {
+        "name": "System Service Discovery",
+        "description": "Adversaries may try to gather information about registered local system services."
+    },
+    "t1040": {
+        "name": "Network Sniffing",
+        "description": "Adversaries may passively sniff network traffic to capture information about an environment, including authentication material passed over the network."
+    },
+    "t1017": {
+        "name": "Application Deployment Software",
+        "description": "Adversaries may deploy malicious software to systems within a network using application deployment systems employed by enterprise administrators."
+    },
+    "t1553.002": {
+        "name": "Code Signing",
+        "description": "Adversaries may create, acquire, or steal code signing materials to sign their malware or tools."
+    },
+    "t1530": {
+        "name": "Data from Cloud Storage",
+        "description": "Adversaries may access data from cloud storage."
+    },
+    "t1565.003": {
+        "name": "Runtime Data Manipulation",
+        "description": "Adversaries may modify systems in order to manipulate the data as it is accessed and displayed to an end user, thus threatening the integrity of the data."
+    },
+    "t1552.002": {
+        "name": "Credentials in Registry",
+        "description": "Adversaries may search the Registry on compromised systems for insecurely stored credentials."
+    },
+    "t1135": {
+        "name": "Network Share Discovery",
+        "description": "Adversaries may look for folders and drives shared on remote systems as a means of identifying sources of information to gather as a precursor for Collection and to identify potential systems of interest for Lateral Movement."
+    },
+    "t1120": {
+        "name": "Peripheral Device Discovery",
+        "description": "Adversaries may attempt to gather information about attached peripheral devices and components connected to a computer system."
+    },
+    "t1036.009": {
+        "name": "Break Process Trees",
+        "description": "An adversary may attempt to evade process tree-based analysis by modifying executed malware's parent process ID (PPID)."
+    },
+    "t1590.004": {
+        "name": "Network Topology",
+        "description": "Adversaries may gather information about the victim's network topology that can be used during targeting."
+    },
+    "t1587.002": {
+        "name": "Code Signing Certificates",
+        "description": "Adversaries may create self-signed code signing certificates that can be used during targeting."
+    },
+    "t1222.001": {
+        "name": "Windows Permissions",
+        "description": "Adversaries may modify file or directory permissions/attributes to evade access control lists (ACLs) and access protected files."
+    },
+    "t1137.006": {
+        "name": "Add-ins",
+        "description": "Adversaries may abuse Microsoft Office add-ins to obtain persistence on a compromised system."
+    },
+    "t1685.002": {
+        "name": "Disable or Modify Cloud Log",
+        "description": "An adversary may disable or modify cloud logging capabilities and integrations to limit what data is collected on their activities and avoid detection."
+    },
+    "t1505.002": {
+        "name": "Transport Agent",
+        "description": "Adversaries may abuse Microsoft transport agents to establish persistent access to systems."
+    },
+    "t1082": {
+        "name": "System Information Discovery",
+        "description": "An adversary may attempt to get detailed information about the operating system and hardware, including version, patches, hotfixes, service packs, and architecture."
+    },
+    "t1071": {
+        "name": "Application Layer Protocol",
+        "description": "Adversaries may communicate using OSI application layer protocols to avoid detection/network filtering by blending in with existing traffic."
+    },
+    "t1574.014": {
+        "name": "AppDomainManager",
+        "description": "Adversaries may execute their own malicious payloads by hijacking how the ."
+    },
+    "t1074.002": {
+        "name": "Remote Data Staging",
+        "description": "Adversaries may stage data collected from multiple systems in a central location or directory on one system prior to Exfiltration."
+    },
+    "t1098.006": {
+        "name": "Additional Container Cluster Roles",
+        "description": "An adversary may add additional roles or permissions to an adversary-controlled user or service account to maintain persistent access to a container orchestration system."
+    },
+    "t1053": {
+        "name": "Scheduled Task/Job",
+        "description": "Adversaries may abuse task scheduling functionality to facilitate initial or recurring execution of malicious code."
+    },
+    "t1218.007": {
+        "name": "Msiexec",
+        "description": "Adversaries may abuse msiexec."
+    },
+    "t1162": {
+        "name": "Login Item",
+        "description": "MacOS provides the option to list specific applications to run when a user logs in."
+    },
+    "t1590.003": {
+        "name": "Network Trust Dependencies",
+        "description": "Adversaries may gather information about the victim's network trust dependencies that can be used during targeting."
+    },
+    "t1498.002": {
+        "name": "Reflection Amplification",
+        "description": "Adversaries may attempt to cause a denial of service (DoS) by reflecting a high-volume of network traffic to a target."
+    },
+    "t1556.002": {
+        "name": "Password Filter DLL",
+        "description": "Adversaries may register malicious password filter dynamic link libraries (DLLs) into the authentication process to acquire user credentials as they are validated."
+    },
+    "t1505.005": {
+        "name": "Terminal Services DLL",
+        "description": "Adversaries may abuse components of Terminal Services to enable persistent access to systems."
+    },
+    "t1059.002": {
+        "name": "AppleScript",
+        "description": "Adversaries may abuse AppleScript for execution."
+    },
+    "t1176": {
+        "name": "Software Extensions",
+        "description": "Adversaries may abuse software extensions to establish persistent access to victim systems."
+    },
+    "t1499.002": {
+        "name": "Service Exhaustion Flood",
+        "description": "Adversaries may target the different network services provided by systems to conduct a denial of service (DoS)."
+    },
+    "t1195.003": {
+        "name": "Compromise Hardware Supply Chain",
+        "description": "Adversaries may manipulate hardware components in products prior to receipt by a final consumer for the purpose of data or system compromise."
+    },
+    "t1106": {
+        "name": "Native API",
+        "description": "Adversaries may interact with the native OS application programming interface (API) to execute behaviors."
+    },
+    "t1558.005": {
+        "name": "Ccache Files",
+        "description": "\nAdversaries may attempt to steal Kerberos tickets stored in credential cache files (or ccache)."
+    },
+    "t1070.007": {
+        "name": "Clear Network Connection History and Configurations",
+        "description": "Adversaries may clear or remove evidence of malicious network connections in order to clean up traces of their operations."
+    },
+    "t1558.004": {
+        "name": "AS-REP Roasting",
+        "description": "Adversaries may reveal credentials of accounts that have disabled Kerberos preauthentication by [Password Cracking](https://attack."
+    },
+    "t1058": {
+        "name": "Service Registry Permissions Weakness",
+        "description": "Windows stores local service configuration information in the Registry under <code>HKLM\\SYSTEM\\CurrentControlSet\\Services</code>."
+    },
+    "t1584.003": {
+        "name": "Virtual Private Server",
+        "description": "Adversaries may compromise third-party Virtual Private Servers (VPSs) that can be used during targeting."
+    },
+    "t1059.010": {
+        "name": "AutoHotKey & AutoIT",
+        "description": "Adversaries may execute commands and perform malicious tasks using AutoIT and AutoHotKey automation scripts."
+    },
+    "t1600.001": {
+        "name": "Reduce Key Space",
+        "description": "Adversaries may reduce the level of effort required to decrypt data transmitted over the network by reducing the cipher strength of encrypted communications."
+    },
+    "t1070.003": {
+        "name": "Clear Command History",
+        "description": "In addition to clearing system logs, an adversary may clear the command history of a compromised account to conceal the actions undertaken during an intrusion."
+    },
+    "t1202": {
+        "name": "Indirect Command Execution",
+        "description": "Adversaries may abuse utilities that allow for command execution to bypass security restrictions that limit the use of command-line interpreters."
+    },
+    "t1024": {
+        "name": "Custom Cryptographic Protocol",
+        "description": "Adversaries may use a custom cryptographic protocol or algorithm to hide command and control traffic."
+    },
+    "t1536": {
+        "name": "Revert Cloud Instance",
+        "description": "An adversary may revert changes made to a cloud instance after they have performed malicious activities in attempt to evade detection and remove evidence of their presence."
+    },
+    "t1091": {
+        "name": "Replication Through Removable Media",
+        "description": "Adversaries may move onto systems, possibly those on disconnected or air-gapped networks, by copying malware to removable media and taking advantage of Autorun features when the media is inserted into a system and executes."
+    },
+    "t1005": {
+        "name": "Data from Local System",
+        "description": "Adversaries may search local system sources, such as file systems, configuration files, local databases, virtual machine files, or process memory, to find files of interest and sensitive data prior to Exfiltration."
+    },
+    "t1140": {
+        "name": "Deobfuscate/Decode Files or Information",
+        "description": "Adversaries may use [Obfuscated Files or Information](https://attack."
+    },
+    "t1137.005": {
+        "name": "Outlook Rules",
+        "description": "Adversaries may abuse Microsoft Outlook rules to obtain persistence on a compromised system."
+    },
+    "t1562": {
+        "name": "Impair Defenses",
+        "description": "Adversaries may maliciously modify components of a victim environment in order to hinder or disable defensive mechanisms."
+    },
+    "t1586.003": {
+        "name": "Cloud Accounts",
+        "description": "Adversaries may compromise cloud accounts that can be used during targeting."
+    },
+    "t1586.002": {
+        "name": "Email Accounts",
+        "description": "Adversaries may compromise email accounts that can be used during targeting."
+    },
+    "t1098.007": {
+        "name": "Additional Local or Domain Groups",
+        "description": "An adversary may add additional local or domain groups to an adversary-controlled account to maintain persistent access to a system or domain."
+    },
+    "t1608.001": {
+        "name": "Upload Malware",
+        "description": "Adversaries may upload malware to third-party or adversary controlled infrastructure to make it accessible during targeting."
+    },
+    "t1195": {
+        "name": "Supply Chain Compromise",
+        "description": "Adversaries may manipulate products or product delivery mechanisms prior to receipt by a final consumer for the purpose of data or system compromise."
+    },
+    "t1190": {
+        "name": "Exploit Public-Facing Application",
+        "description": "Adversaries may attempt to exploit a weakness in an Internet-facing host or system to initially access a network."
+    },
+    "t1558": {
+        "name": "Steal or Forge Kerberos Tickets",
+        "description": "Adversaries may attempt to subvert Kerberos authentication by stealing or forging Kerberos tickets to enable [Pass the Ticket](https://attack."
+    },
+    "t1555": {
+        "name": "Credentials from Password Stores",
+        "description": "Adversaries may search for common password storage locations to obtain user credentials."
+    },
+    "t1567": {
+        "name": "Exfiltration Over Web Service",
+        "description": "Adversaries may use an existing, legitimate external Web service to exfiltrate data rather than their primary command and control channel."
+    },
+    "t1219": {
+        "name": "Remote Access Tools",
+        "description": "An adversary may use legitimate remote access tools to establish an interactive command and control channel within a network."
+    },
+    "t1583.001": {
+        "name": "Domains",
+        "description": "Adversaries may acquire domains that can be used during targeting."
+    },
+    "t1560.002": {
+        "name": "Archive via Library",
+        "description": "An adversary may compress or encrypt data that is collected prior to exfiltration using 3rd party libraries."
+    },
+    "t1055.003": {
+        "name": "Thread Execution Hijacking",
+        "description": "Adversaries may inject malicious code into hijacked processes in order to evade process-based defenses as well as possibly elevate privileges."
+    },
+    "t1684": {
+        "name": "Social Engineering",
+        "description": "Adversaries may use social engineering techniques to influence users to take actions that result in unauthorized access, approval of changes, disclosure of sensitive information, or execution of adversary-supplied instructions (i."
+    },
+    "t1079": {
+        "name": "Multilayer Encryption",
+        "description": "An adversary performs C2 communications using multiple layers of encryption, typically (but not exclusively) tunneling a custom encryption scheme within a protocol encryption scheme such as HTTPS or SMTPS."
+    },
+    "t1036": {
+        "name": "Masquerading",
+        "description": "Adversaries may attempt to manipulate features of their artifacts to make them appear legitimate or benign to users and/or security tools."
+    },
+    "t1546.011": {
+        "name": "Application Shimming",
+        "description": "Adversaries may establish persistence and/or elevate privileges by executing malicious content triggered by application shims."
+    },
+    "t1552": {
+        "name": "Unsecured Credentials",
+        "description": "Adversaries may search compromised systems to find and obtain insecurely stored credentials."
+    },
+    "t1547.010": {
+        "name": "Port Monitors",
+        "description": "Adversaries may use port monitors to run an adversary supplied DLL during system boot for persistence or privilege escalation."
+    },
+    "t1070.008": {
+        "name": "Clear Mailbox Data",
+        "description": "Adversaries may modify mail and mail application data to remove evidence of their activity."
+    },
+    "t1037.002": {
+        "name": "Login Hook",
+        "description": "Adversaries may use a Login Hook to establish persistence executed upon user logon."
+    },
+    "t1659": {
+        "name": "Content Injection",
+        "description": "Adversaries may gain access and continuously communicate with victims by injecting malicious content into systems through online network traffic."
+    },
+    "t1055": {
+        "name": "Process Injection",
+        "description": "Adversaries may inject code into processes in order to evade process-based defenses as well as possibly elevate privileges."
+    },
+    "t1567.004": {
+        "name": "Exfiltration Over Webhook",
+        "description": "Adversaries may exfiltrate data to a webhook endpoint rather than over their primary command and control channel."
+    },
+    "t1139": {
+        "name": "Bash History",
+        "description": "Bash keeps track of the commands users type on the command-line with the \"history\" utility."
+    },
+    "t1205": {
+        "name": "Traffic Signaling",
+        "description": "Adversaries may use traffic signaling to hide open ports or other malicious functionality used for persistence or command and control."
+    },
+    "t1021.008": {
+        "name": "Direct Cloud VM Connections",
+        "description": "Adversaries may leverage [Valid Accounts](https://attack."
+    },
+    "t1503": {
+        "name": "Credentials from Web Browsers",
+        "description": "Adversaries may acquire credentials from web browsers by reading files specific to the target browser."
+    },
+    "t1218": {
+        "name": "System Binary Proxy Execution",
+        "description": "Adversaries may bypass process and/or signature-based defenses by proxying execution of malicious content with signed, or otherwise trusted, binaries."
+    },
+    "t1153": {
+        "name": "Source",
+        "description": "**This technique has been deprecated and should no longer be used."
+    },
+    "t1038": {
+        "name": "DLL Search Order Hijacking",
+        "description": "Windows systems use a common method to look for required DLLs to load into a program."
+    },
+    "t1050": {
+        "name": "New Service",
+        "description": "When operating systems boot up, they can start programs or applications called services that perform background system functions."
+    },
+    "t1070.006": {
+        "name": "Timestomp",
+        "description": "Adversaries may modify file time attributes to hide new files or changes to existing files."
+    },
+    "t1557.004": {
+        "name": "Evil Twin",
+        "description": "Adversaries may host seemingly genuine Wi-Fi access points to deceive users into connecting to malicious networks as a way of supporting follow-on behaviors such as [Network Sniffing](https://attack."
+    },
+    "t1620": {
+        "name": "Reflective Code Loading",
+        "description": "Adversaries may reflectively load code into a process in order to conceal the execution of malicious payloads."
+    },
+    "t1016.002": {
+        "name": "Wi-Fi Discovery",
+        "description": "Adversaries may search for information about Wi-Fi networks, such as network names and passwords, on compromised systems."
+    },
+    "t1480.002": {
+        "name": "Mutual Exclusion",
+        "description": "Adversaries may constrain execution or actions based on the presence of a mutex associated with malware."
+    },
+    "t1564.011": {
+        "name": "Ignore Process Interrupts",
+        "description": "Adversaries may evade defensive mechanisms by executing commands that hide from process interrupt signals."
+    },
+    "t1611": {
+        "name": "Escape to Host",
+        "description": "Adversaries may break out of a container or virtualized environment to gain access to the underlying host."
+    },
+    "t1518.002": {
+        "name": "Backup Software Discovery",
+        "description": "Adversaries may attempt to get a listing of backup software or configurations that are installed on a system."
+    },
+    "t1547.009": {
+        "name": "Shortcut Modification",
+        "description": "Adversaries may create or modify shortcuts that can execute a program during system boot or user login."
+    },
+    "t1010": {
+        "name": "Application Window Discovery",
+        "description": "Adversaries may attempt to get a listing of open application windows."
+    },
+    "t1569.003": {
+        "name": "Systemctl",
+        "description": "Adversaries may abuse systemctl to execute commands or programs."
+    },
+    "t1032": {
+        "name": "Standard Cryptographic Protocol",
+        "description": "Adversaries may explicitly employ a known encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol."
+    },
+    "t1087.003": {
+        "name": "Email Account",
+        "description": "Adversaries may attempt to get a listing of email addresses and accounts."
+    },
+    "t1062": {
+        "name": "Hypervisor",
+        "description": "**This technique has been deprecated and should no longer be used."
+    },
+    "t1497.003": {
+        "name": "Time Based Checks",
+        "description": "Adversaries may employ various time-based methods to detect virtualization and analysis environments, particularly those that attempt to manipulate time mechanisms to simulate longer elapses of time."
+    },
+    "t1182": {
+        "name": "AppCert DLLs",
+        "description": "Dynamic-link libraries (DLLs) that are specified in the AppCertDLLs Registry key under <code>HKEY_LOCAL_MACHINE\\System\\CurrentControlSet\\Control\\Session Manager</code> are loaded into every process that calls the ubiquitously used application programming interface (API) functions CreateProcess, CreateProcessAsUser, CreateProcessWithLoginW, CreateProcessWithTokenW, or WinExec."
+    },
+    "t1218.003": {
+        "name": "CMSTP",
+        "description": "Adversaries may abuse CMSTP to proxy execution of malicious code."
+    },
+    "t1563.001": {
+        "name": "SSH Hijacking",
+        "description": "Adversaries may hijack a legitimate user's SSH session to move laterally within an environment."
+    },
+    "t1562.002": {
+        "name": "Disable Windows Event Logging",
+        "description": "Adversaries may disable Windows event logging to limit data that can be leveraged for detections and audits."
+    },
+    "t1029": {
+        "name": "Scheduled Transfer",
+        "description": "Adversaries may schedule data exfiltration to be performed only at certain times of day or at certain intervals."
+    },
+    "t1021.002": {
+        "name": "SMB/Windows Admin Shares",
+        "description": "Adversaries may use [Valid Accounts](https://attack."
+    },
+    "t1525": {
+        "name": "Implant Internal Image",
+        "description": "Adversaries may implant cloud or container images with malicious code to establish persistence after gaining access to an environment."
+    },
+    "t1572": {
+        "name": "Protocol Tunneling",
+        "description": "Adversaries may tunnel network communications to and from a victim system within a separate protocol to avoid detection/network filtering and/or enable access to otherwise unreachable systems."
+    },
+    "t1218.002": {
+        "name": "Control Panel",
+        "description": "Adversaries may abuse control."
+    },
+    "t1599.001": {
+        "name": "Network Address Translation Traversal",
+        "description": "Adversaries may bridge network boundaries by modifying a network device\u2019s Network Address Translation (NAT) configuration."
+    },
+    "t1608.002": {
+        "name": "Upload Tool",
+        "description": "Adversaries may upload tools to third-party or adversary controlled infrastructure to make it accessible during targeting."
+    },
+    "t1547.005": {
+        "name": "Security Support Provider",
+        "description": "Adversaries may abuse security support providers (SSPs) to execute DLLs when the system boots."
+    },
+    "t1036.011": {
+        "name": "Overwrite Process Arguments",
+        "description": "Adversaries may modify a process's in-memory arguments to change its name in order to appear as a legitimate or benign process."
+    },
+    "t1004": {
+        "name": "Winlogon Helper DLL",
+        "description": "Winlogon."
+    },
+    "t1009": {
+        "name": "Binary Padding",
+        "description": "Adversaries can use binary padding to add junk data and change the on-disk representation of malware without affecting the functionality or behavior of the binary."
+    },
+    "t1550": {
+        "name": "Use Alternate Authentication Material",
+        "description": "Adversaries may use alternate authentication material, such as password hashes, Kerberos tickets, and application access tokens, in order to move laterally within an environment and bypass normal system access controls."
+    },
+    "t1076": {
+        "name": "Remote Desktop Protocol",
+        "description": "Remote desktop is a common feature in operating systems."
+    },
+    "t1597.001": {
+        "name": "Threat Intel Vendors",
+        "description": "Adversaries may search private data from threat intelligence vendors for information that can be used during targeting."
+    },
+    "t1011": {
+        "name": "Exfiltration Over Other Network Medium",
+        "description": "Adversaries may attempt to exfiltrate data over a different network medium than the command and control channel."
+    },
+    "t1602.002": {
+        "name": "Network Device Configuration Dump",
+        "description": "Adversaries may access network configuration files to collect sensitive data about the device and the network."
+    },
+    "t1589": {
+        "name": "Gather Victim Identity Information",
+        "description": "Adversaries may gather information about the victim's identity that can be used during targeting."
+    },
+    "t1131": {
+        "name": "Authentication Package",
+        "description": "Windows Authentication Package DLLs are loaded by the Local Security Authority (LSA) process at system start."
+    },
+    "t1181": {
+        "name": "Extra Window Memory Injection",
+        "description": "Before creating a window, graphical Windows-based processes must prescribe to or register a windows class, which stipulate appearance and behavior (via windows procedures, which are functions that handle input/output of data)."
+    },
+    "t1562.004": {
+        "name": "Disable or Modify System Firewall",
+        "description": "Adversaries may disable or modify system firewalls in order to bypass controls limiting network usage."
+    },
+    "t1560": {
+        "name": "Archive Collected Data",
+        "description": "An adversary may compress and/or encrypt data that is collected prior to exfiltration."
+    },
+    "t1152": {
+        "name": "Launchctl",
+        "description": "Launchctl controls the macOS launchd process which handles things like launch agents and launch daemons, but can execute other commands or programs itself."
+    },
+    "t1553.003": {
+        "name": "SIP and Trust Provider Hijacking",
+        "description": "Adversaries may tamper with SIP and trust provider components to mislead the operating system and application control tools when conducting signature validation checks."
+    },
+    "t1483": {
+        "name": "Domain Generation Algorithms",
+        "description": "Adversaries may make use of Domain Generation Algorithms (DGAs) to dynamically identify a destination for command and control traffic rather than relying on a list of static IP addresses or domains."
+    },
+    "t1185": {
+        "name": "Browser Session Hijacking",
+        "description": "Adversaries may take advantage of security vulnerabilities and inherent functionality in browser software to change content, modify user-behaviors, and intercept information as part of various browser session hijacking techniques."
+    },
+    "t1021": {
+        "name": "Remote Services",
+        "description": "Adversaries may use [Valid Accounts](https://attack."
+    },
+    "t1071.003": {
+        "name": "Mail Protocols",
+        "description": "Adversaries may communicate using application layer protocols associated with electronic mail delivery to avoid detection/network filtering by blending in with existing traffic."
+    },
+    "t1556.007": {
+        "name": "Hybrid Identity",
+        "description": "Adversaries may patch, modify, or otherwise backdoor cloud authentication processes that are tied to on-premises user identities in order to bypass typical authentication mechanisms, access credentials, and enable persistent access to accounts."
+    },
+    "t1595.002": {
+        "name": "Vulnerability Scanning",
+        "description": "Adversaries may scan victims for vulnerabilities that can be used during targeting."
+    },
+    "t1059.009": {
+        "name": "Cloud API",
+        "description": "Adversaries may abuse cloud APIs to execute malicious commands."
+    },
+    "t1596": {
+        "name": "Search Open Technical Databases",
+        "description": "Adversaries may search freely available technical databases for information about victims that can be used during targeting."
+    },
+    "t1218.015": {
+        "name": "Electron Applications",
+        "description": "Adversaries may abuse components of the Electron framework to execute malicious code."
+    },
+    "t1562.012": {
+        "name": "Disable or Modify Linux Audit System",
+        "description": "Adversaries may disable or modify the Linux audit system to hide malicious activity and avoid detection."
+    },
+    "t1207": {
+        "name": "Rogue Domain Controller",
+        "description": "Adversaries may register a rogue Domain Controller to enable manipulation of Active Directory data."
+    },
+    "t1553.006": {
+        "name": "Code Signing Policy Modification",
+        "description": "Adversaries may modify code signing policies to enable execution of unsigned or self-signed code."
+    },
+    "t1610": {
+        "name": "Deploy Container",
+        "description": "Adversaries may deploy a container into an environment to facilitate execution or evade defenses."
+    },
+    "t1107": {
+        "name": "File Deletion",
+        "description": "Adversaries may delete files left behind by the actions of their intrusion activity."
+    },
+    "t1145": {
+        "name": "Private Keys",
+        "description": "Private cryptographic keys and certificates are used for authentication, encryption/decryption, and digital signatures."
+    },
+    "t1112": {
+        "name": "Modify Registry",
+        "description": "Adversaries may interact with the Windows Registry as part of a variety of other techniques to aid in defense evasion, persistence, and execution."
+    },
+    "t1543.004": {
+        "name": "Launch Daemon",
+        "description": "Adversaries may create or modify Launch Daemons to execute malicious payloads as part of persistence."
+    },
+    "t1580": {
+        "name": "Cloud Infrastructure Discovery",
+        "description": "An adversary may attempt to discover infrastructure and resources that are available within an infrastructure-as-a-service (IaaS) environment."
+    },
+    "t1555.003": {
+        "name": "Credentials from Web Browsers",
+        "description": "Adversaries may acquire credentials from web browsers by reading files specific to the target browser."
+    },
+    "t1574.008": {
+        "name": "Path Interception by Search Order Hijacking",
+        "description": "Adversaries may execute their own malicious payloads by hijacking the search order used to load other programs."
+    },
+    "t1491": {
+        "name": "Defacement",
+        "description": "Adversaries may modify visual content available internally or externally to an enterprise network, thus affecting the integrity of the original content."
+    },
+    "t1535": {
+        "name": "Unused/Unsupported Cloud Regions",
+        "description": "Adversaries may create cloud instances in unused geographic service regions in order to evade detection."
+    },
+    "t1557.003": {
+        "name": "DHCP Spoofing",
+        "description": "Adversaries may redirect network traffic to adversary-owned systems by spoofing Dynamic Host Configuration Protocol (DHCP) traffic and acting as a malicious DHCP server on the victim network."
+    },
+    "t1155": {
+        "name": "AppleScript",
+        "description": "macOS and OS X applications send AppleEvent messages to each other for interprocess communications (IPC)."
+    },
+    "t1563": {
+        "name": "Remote Service Session Hijacking",
+        "description": "Adversaries may take control of preexisting sessions with remote services to move laterally in an environment."
+    },
+    "t1564.013": {
+        "name": "Bind Mounts",
+        "description": "Adversaries may abuse bind mounts on file structures to hide their activity and artifacts from native utilities."
+    },
+    "t1027.001": {
+        "name": "Binary Padding",
+        "description": "Adversaries may use binary padding to add junk data and change the on-disk representation of malware."
+    },
+    "t1505.003": {
+        "name": "Web Shell",
+        "description": "Adversaries may backdoor web servers with web shells to establish persistent access to systems."
+    },
+    "t1484.001": {
+        "name": "Group Policy Modification",
+        "description": "Adversaries may modify Group Policy Objects (GPOs) to subvert the intended discretionary access controls for a domain, usually with the intention of escalating privileges on the domain."
+    },
+    "t1685.006": {
+        "name": "Clear Linux or Mac System Logs",
+        "description": "Adversaries may clear system logs to hide evidence of an intrusion."
+    },
+    "t1217": {
+        "name": "Browser Information Discovery",
+        "description": "Adversaries may enumerate information about browsers to learn more about compromised environments."
+    },
+    "t1552.004": {
+        "name": "Private Keys",
+        "description": "Adversaries may search for private key certificate files on compromised systems for insecurely stored credentials."
+    },
+    "t1583.004": {
+        "name": "Server",
+        "description": "Adversaries may buy, lease, rent, or obtain physical servers\u00a0that can be used during targeting."
+    },
+    "t1021.006": {
+        "name": "Windows Remote Management",
+        "description": "Adversaries may use [Valid Accounts](https://attack."
+    },
+    "t1011.001": {
+        "name": "Exfiltration Over Bluetooth",
+        "description": "Adversaries may attempt to exfiltrate data over Bluetooth rather than the command and control channel."
+    },
+    "t1078.001": {
+        "name": "Default Accounts",
+        "description": "Adversaries may obtain and abuse credentials of a default account as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion."
+    },
+    "t1547.003": {
+        "name": "Time Providers",
+        "description": "Adversaries may abuse time providers to execute DLLs when the system boots."
+    },
+    "t1183": {
+        "name": "Image File Execution Options Injection",
+        "description": "Image File Execution Options (IFEO) enable a developer to attach a debugger to an application."
+    },
+    "t1085": {
+        "name": "Rundll32",
+        "description": "The rundll32."
+    },
+    "t1031": {
+        "name": "Modify Existing Service",
+        "description": "Windows service configuration information, including the file path to the service's executable or recovery programs/commands, is stored in the Registry."
+    },
+    "t1546.005": {
+        "name": "Trap",
+        "description": "Adversaries may establish persistence by executing malicious content triggered by an interrupt signal."
+    },
+    "t1574.006": {
+        "name": "Dynamic Linker Hijacking",
+        "description": "Adversaries may execute their own malicious payloads by hijacking environment variables the dynamic linker uses to load shared libraries."
+    },
+    "t1136.001": {
+        "name": "Local Account",
+        "description": "Adversaries may create a local account to maintain access to victim systems."
+    },
+    "t1681": {
+        "name": "Search Threat Vendor Data",
+        "description": "Threat actors may seek information/indicators from closed or open threat intelligence sources gathered about their own campaigns, as well as those conducted by other adversaries that may align with their target industries, capabilities/objectives, or other operational concerns."
+    },
+    "t1674": {
+        "name": "Input Injection",
+        "description": "Adversaries may simulate keystrokes on a victim\u2019s computer by various means to perform any type of action on behalf of the user, such as launching the command interpreter using keyboard shortcuts,  typing an inline script to be executed, or interacting directly with a GUI-based application."
+    },
+    "t1092": {
+        "name": "Communication Through Removable Media",
+        "description": "Adversaries can perform command and control between compromised hosts on potentially disconnected networks using removable media to transfer commands from system to system."
+    },
+    "t1070.001": {
+        "name": "Clear Windows Event Logs",
+        "description": "Adversaries may clear Windows Event Logs to hide the activity of an intrusion."
+    },
+    "t1585.002": {
+        "name": "Email Accounts",
+        "description": "Adversaries may create email accounts that can be used during targeting."
+    },
+    "t1557.001": {
+        "name": "Name Resolution Poisoning and SMB Relay",
+        "description": "By responding to LLMNR/NBT-NS/mDNS network traffic, adversaries may spoof an authoritative source for name resolution to force communication with an adversary controlled system."
+    },
+    "t1222": {
+        "name": "File and Directory Permissions Modification",
+        "description": "Adversaries may modify file or directory permissions/attributes to evade access control lists (ACLs) and access protected files."
+    },
+    "t1003.001": {
+        "name": "LSASS Memory",
+        "description": "Adversaries may attempt to access credential material stored in the process memory of the Local Security Authority Subsystem Service (LSASS)."
+    },
+    "t1053.001": {
+        "name": "At (Linux)",
+        "description": "Adversaries may abuse the [at](https://attack."
+    },
+    "t1176.002": {
+        "name": "IDE Extensions",
+        "description": "Adversaries may abuse an integrated development environment (IDE) extension to establish persistent access to victim systems."
+    },
+    "t1179": {
+        "name": "Hooking",
+        "description": "Windows processes often leverage application programming interface (API) functions to perform tasks that require reusable system resources."
+    },
+    "t1595": {
+        "name": "Active Scanning",
+        "description": "Adversaries may execute active reconnaissance scans to gather information that can be used during targeting."
+    },
+    "t1027.016": {
+        "name": "Junk Code Insertion",
+        "description": "Adversaries may use junk code / dead code to obfuscate a malware\u2019s functionality."
+    },
+    "t1547.011": {
+        "name": "Plist Modification",
+        "description": "Adversaries can modify property list files (plist files) to execute their code as part of establishing persistence."
+    },
+    "t1548": {
+        "name": "Abuse Elevation Control Mechanism",
+        "description": "Adversaries may circumvent mechanisms designed to control privilege elevation to gain higher-level permissions."
+    },
+    "t1134.002": {
+        "name": "Create Process with Token",
+        "description": "Adversaries may create a new process with an existing token to escalate privileges and bypass access controls."
+    },
+    "t1548.001": {
+        "name": "Setuid and Setgid",
+        "description": "An adversary may abuse configurations where an application has the setuid or setgid bits set in order to get code running in a different (and possibly more privileged) user\u2019s context."
+    },
+    "t1547.004": {
+        "name": "Winlogon Helper DLL",
+        "description": "Adversaries may abuse features of Winlogon to execute DLLs and/or executables when a user logs in."
+    },
+    "t1019": {
+        "name": "System Firmware",
+        "description": "The BIOS (Basic Input/Output System) and The Unified Extensible Firmware Interface (UEFI) or Extensible Firmware Interface (EFI) are examples of system firmware that operate as the software interface between the operating system and hardware of a computer."
+    },
+    "t1021.003": {
+        "name": "Distributed Component Object Model",
+        "description": "Adversaries may use [Valid Accounts](https://attack."
+    },
+    "t1042": {
+        "name": "Change Default File Association",
+        "description": "When a file is opened, the default program used to open the file (also called the file association or handler) is checked."
+    },
+    "t1117": {
+        "name": "Regsvr32",
+        "description": "Regsvr32."
+    },
+    "t1110.003": {
+        "name": "Password Spraying",
+        "description": "Adversaries may use a single or small list of commonly used passwords against many different accounts to attempt to acquire valid account credentials."
+    },
+    "t1090.002": {
+        "name": "External Proxy",
+        "description": "Adversaries may use an external proxy to act as an intermediary for network communications to a command and control server to avoid direct connections to their infrastructure."
+    },
+    "t1056.003": {
+        "name": "Web Portal Capture",
+        "description": "Adversaries may install code on externally facing portals, such as a VPN login page, to capture and transmit credentials of users who attempt to log into the service."
+    },
+    "t1589.002": {
+        "name": "Email Addresses",
+        "description": "Adversaries may gather email addresses that can be used during targeting."
+    },
+    "t1164": {
+        "name": "Re-opened Applications",
+        "description": "Starting in Mac OS X 10."
+    },
+    "t1054": {
+        "name": "Indicator Blocking",
+        "description": "An adversary may attempt to block indicators or events typically captured by sensors from being gathered and analyzed."
+    },
+    "t1598.004": {
+        "name": "Spearphishing Voice",
+        "description": "Adversaries may use voice communications to elicit sensitive information that can be used during targeting."
+    },
+    "t1683.001": {
+        "name": "Written Content",
+        "description": "Adversaries may create or tailor written materials to support targeting and malicious operations."
+    },
+    "t1108": {
+        "name": "Redundant Access",
+        "description": "**This technique has been deprecated."
+    },
+    "t1193": {
+        "name": "Spearphishing Attachment",
+        "description": "Spearphishing attachment is a specific variant of spearphishing."
+    },
+    "t1003.005": {
+        "name": "Cached Domain Credentials",
+        "description": "Adversaries may attempt to access cached domain credentials used to allow authentication to occur in the event a domain controller is unavailable."
+    },
+    "t1098.004": {
+        "name": "SSH Authorized Keys",
+        "description": "Adversaries may modify the SSH <code>authorized_keys</code> file to maintain persistence on a victim host."
+    },
+    "t1673": {
+        "name": "Virtual Machine Discovery",
+        "description": "An adversary may attempt to enumerate running virtual machines (VMs) after gaining access to a host or hypervisor."
+    },
+    "t1215": {
+        "name": "Kernel Modules and Extensions",
+        "description": "Loadable Kernel Modules (or LKMs) are pieces of code that can be loaded and unloaded into the kernel upon demand."
+    },
+    "t1101": {
+        "name": "Security Support Provider",
+        "description": "Windows Security Support Provider (SSP) DLLs are loaded into the Local Security Authority (LSA) process at system start."
+    },
+    "t1590.006": {
+        "name": "Network Security Appliances",
+        "description": "Adversaries may gather information about the victim's network security appliances that can be used during targeting."
+    },
+    "t1546.012": {
+        "name": "Image File Execution Options Injection",
+        "description": "Adversaries may establish persistence and/or elevate privileges by executing malicious content triggered by Image File Execution Options (IFEO) debuggers."
+    },
+    "t1218.008": {
+        "name": "Odbcconf",
+        "description": "Adversaries may abuse odbcconf."
+    },
+    "t1593.002": {
+        "name": "Search Engines",
+        "description": "Adversaries may use search engines to collect information about victims that can be used during targeting."
+    },
+    "t1177": {
+        "name": "LSASS Driver",
+        "description": "The Windows security subsystem is a set of components that manage and enforce the security policy for a computer or domain."
+    },
+    "t1591.002": {
+        "name": "Business Relationships",
+        "description": "Adversaries may gather information about the victim's business relationships that can be used during targeting."
+    },
+    "t1548.005": {
+        "name": "Temporary Elevated Cloud Access",
+        "description": "Adversaries may abuse permission configurations that allow them to gain temporarily elevated access to cloud resources."
+    },
+    "t1125": {
+        "name": "Video Capture",
+        "description": "An adversary can leverage a computer's peripheral devices (e."
+    },
+    "t1144": {
+        "name": "Gatekeeper Bypass",
+        "description": "In macOS and OS X, when applications or programs are downloaded from the internet, there is a special attribute set on the file called <code>com."
+    },
+    "t1045": {
+        "name": "Software Packing",
+        "description": "Software packing is a method of compressing or encrypting an executable."
+    },
+    "t1055.013": {
+        "name": "Process Doppelg\u00e4nging",
+        "description": "Adversaries may inject malicious code into process via process doppelg\u00e4nging in order to evade process-based defenses as well as possibly elevate privileges."
+    },
+    "t1016": {
+        "name": "System Network Configuration Discovery",
+        "description": "Adversaries may look for details about the network configuration and settings, such as IP and/or MAC addresses, of systems they access or through information discovery of remote systems."
+    },
+    "t1578.003": {
+        "name": "Delete Cloud Instance",
+        "description": "An adversary may delete a cloud instance after they have performed malicious activities in an attempt to evade detection and remove evidence of their presence."
+    },
+    "t1593.003": {
+        "name": "Code Repositories",
+        "description": "Adversaries may search public code repositories for information about victims that can be used during targeting."
+    },
+    "t1574.005": {
+        "name": "Executable Installer File Permissions Weakness",
+        "description": "Adversaries may execute their own malicious payloads by hijacking the binaries used by an installer."
+    },
+    "t1546.008": {
+        "name": "Accessibility Features",
+        "description": "Adversaries may establish persistence and/or elevate privileges by executing malicious content triggered by accessibility features."
+    },
+    "t1496.002": {
+        "name": "Bandwidth Hijacking",
+        "description": "Adversaries may leverage the network bandwidth resources of co-opted systems to complete resource-intensive tasks, which may impact system and/or hosted service availability."
+    },
+    "t1504": {
+        "name": "PowerShell Profile",
+        "description": "Adversaries may gain persistence and elevate privileges in certain situations by abusing [PowerShell](https://attack."
+    },
+    "t1198": {
+        "name": "SIP and Trust Provider Hijacking",
+        "description": "In user mode, Windows Authenticode (Citation: Microsoft Authenticode) digital signatures are used to verify a file's origin and integrity, variables that may be used to establish trust in signed code (ex: a driver with a valid Microsoft signature may be handled as safe)."
+    },
+    "t1087": {
+        "name": "Account Discovery",
+        "description": "Adversaries may attempt to get a listing of valid accounts, usernames, or email addresses on a system or within a compromised environment."
+    },
+    "t1090": {
+        "name": "Proxy",
+        "description": "Adversaries may use a connection proxy to direct network traffic between systems or act as an intermediary for network communications to a command and control server to avoid direct connections to their infrastructure."
+    },
+    "t1059": {
+        "name": "Command and Scripting Interpreter",
+        "description": "Adversaries may abuse command and script interpreters to execute commands, scripts, or binaries."
+    },
+    "t1204.005": {
+        "name": "Malicious Library",
+        "description": "Adversaries may rely on a user installing a malicious library to facilitate execution."
+    },
+    "t1562.006": {
+        "name": "Indicator Blocking",
+        "description": "An adversary may attempt to block indicators or events typically captured by sensors from being gathered and analyzed."
+    },
+    "t1685.005": {
+        "name": "Clear Windows Event Logs",
+        "description": "Adversaries may clear Windows Event Logs to hide the activity of an intrusion."
+    },
+    "t1136.002": {
+        "name": "Domain Account",
+        "description": "Adversaries may create a domain account to maintain access to victim systems."
+    },
+    "t1564.014": {
+        "name": "Extended Attributes",
+        "description": "Adversaries may abuse extended attributes (xattrs) on macOS and Linux to hide their malicious data in order to evade detection."
+    },
+    "t1589.003": {
+        "name": "Employee Names",
+        "description": "Adversaries may gather employee names that can be used during targeting."
+    },
+    "t1677": {
+        "name": "Poisoned Pipeline Execution",
+        "description": "Adversaries may manipulate continuous integration / continuous development (CI/CD) processes by injecting malicious code into the build process."
+    },
+    "t1482": {
+        "name": "Domain Trust Discovery",
+        "description": "Adversaries may attempt to gather information on domain trust relationships that may be used to identify lateral movement opportunities in Windows multi-domain/forest environments."
+    },
+    "t1558.001": {
+        "name": "Golden Ticket",
+        "description": "Adversaries who have the KRBTGT account password hash may forge Kerberos ticket-granting tickets (TGT), also known as a golden ticket."
+    },
+    "t1175": {
+        "name": "Component Object Model and Distributed COM",
+        "description": "**This technique has been deprecated."
+    },
+    "t1020": {
+        "name": "Automated Exfiltration",
+        "description": "Adversaries may exfiltrate data, such as sensitive documents, through the use of automated processing after being gathered during Collection."
+    },
+    "t1592.004": {
+        "name": "Client Configurations",
+        "description": "Adversaries may gather information about the victim's client configurations that can be used during targeting."
+    },
+    "t1562.007": {
+        "name": "Disable or Modify Cloud Firewall",
+        "description": "Adversaries may disable or modify a firewall within a cloud environment to bypass controls that limit access to cloud resources."
+    },
+    "t1219.001": {
+        "name": "IDE Tunneling",
+        "description": "Adversaries may abuse Integrated Development Environment (IDE) software with remote development features to establish an interactive command and control channel on target systems within a network."
+    },
+    "t1036.002": {
+        "name": "Right-to-Left Override",
+        "description": "Adversaries may abuse the right-to-left override (RTLO or RLO) character (U+202E) to disguise a string and/or file name to make it appear benign."
+    },
+    "t1588.001": {
+        "name": "Malware",
+        "description": "Adversaries may buy, steal, or download malware that can be used during targeting."
+    },
+    "t1027.017": {
+        "name": "SVG Smuggling",
+        "description": "Adversaries may smuggle data and files past content filters by hiding malicious payloads inside of seemingly benign SVG files."
+    },
+    "t1542.002": {
+        "name": "Component Firmware",
+        "description": "Adversaries may modify component firmware to persist on systems."
+    },
+    "t1070": {
+        "name": "Indicator Removal",
+        "description": "Adversaries may selectively delete or modify artifacts generated to reduce indications of their presence and blend in with legitimate activity."
+    },
+    "t1048.001": {
+        "name": "Exfiltration Over Symmetric Encrypted Non-C2 Protocol",
+        "description": "Adversaries may steal data by exfiltrating it over a symmetrically encrypted network protocol other than that of the existing command and control channel."
+    },
+    "t1137.001": {
+        "name": "Office Template Macros",
+        "description": "Adversaries may abuse Microsoft Office templates to obtain persistence on a compromised system."
+    },
+    "t1583.003": {
+        "name": "Virtual Private Server",
+        "description": "Adversaries may rent Virtual Private Servers (VPSs)\u00a0that can be used during targeting."
+    },
+    "t1213.001": {
+        "name": "Confluence",
+        "description": "\nAdversaries may leverage Confluence repositories to mine valuable information."
+    },
+    "t1550.003": {
+        "name": "Pass the Ticket",
+        "description": "Adversaries may \u201cpass the ticket\u201d using stolen Kerberos tickets to move laterally within an environment, bypassing normal system access controls."
+    },
+    "t1609": {
+        "name": "Container Administration Command",
+        "description": "Adversaries may abuse a container administration service to execute commands within a container."
+    },
+    "t1083": {
+        "name": "File and Directory Discovery",
+        "description": "Adversaries may enumerate files and directories or may search in specific locations of a host or network share for certain information within a file system."
+    },
+    "t1568": {
+        "name": "Dynamic Resolution",
+        "description": "Adversaries may dynamically establish connections to command and control infrastructure to evade common detections and remediations."
+    },
+    "t1036.004": {
+        "name": "Masquerade Task or Service",
+        "description": "Adversaries may attempt to manipulate the name of a task or service to make it appear legitimate or benign."
+    },
+    "t1055.004": {
+        "name": "Asynchronous Procedure Call",
+        "description": "Adversaries may inject malicious code into processes via the asynchronous procedure call (APC) queue in order to evade process-based defenses as well as possibly elevate privileges."
+    },
+    "t1020.001": {
+        "name": "Traffic Duplication",
+        "description": "Adversaries may leverage traffic mirroring in order to automate data exfiltration over compromised infrastructure."
+    },
+    "t1138": {
+        "name": "Application Shimming",
+        "description": "The Microsoft Windows Application Compatibility Infrastructure/Framework (Application Shim) was created to allow for backward compatibility of software as the operating system codebase changes over time."
+    },
+    "t1647": {
+        "name": "Plist File Modification",
+        "description": "Adversaries may modify property list files (plist files) to enable other malicious activity, while also potentially evading and bypassing system defenses."
+    },
+    "t1127.003": {
+        "name": "JamPlus",
+        "description": "Adversaries may use `JamPlus` to proxy the execution of a malicious script."
+    },
+    "t1546.009": {
+        "name": "AppCert DLLs",
+        "description": "Adversaries may establish persistence and/or elevate privileges by executing malicious content triggered by AppCert DLLs loaded into processes."
+    },
+    "t1191": {
+        "name": "CMSTP",
+        "description": "The Microsoft Connection Manager Profile Installer (CMSTP."
+    },
+    "t1188": {
+        "name": "Multi-hop Proxy",
+        "description": "To disguise the source of malicious traffic, adversaries may chain together multiple proxies."
+    },
+    "t1114.003": {
+        "name": "Email Forwarding Rule",
+        "description": "Adversaries may setup email forwarding rules to collect sensitive information."
+    },
+    "t1074": {
+        "name": "Data Staged",
+        "description": "Adversaries may stage collected data in a central location or directory prior to Exfiltration."
+    },
+    "t1649": {
+        "name": "Steal or Forge Authentication Certificates",
+        "description": "Adversaries may steal or forge certificates used for authentication to access remote systems or resources."
+    },
+    "t1098.005": {
+        "name": "Device Registration",
+        "description": "Adversaries may register a device to an adversary-controlled account."
+    },
+    "t1049": {
+        "name": "System Network Connections Discovery",
+        "description": "Adversaries may attempt to get a listing of network connections to or from the compromised system they are currently accessing or from remote systems by querying for information over the network."
+    },
+    "t1584": {
+        "name": "Compromise Infrastructure",
+        "description": "Adversaries may compromise third-party infrastructure that can be used during targeting."
+    },
+    "t1553.005": {
+        "name": "Mark-of-the-Web Bypass",
+        "description": "Adversaries may abuse specific file formats to subvert Mark-of-the-Web (MOTW) controls."
+    },
+    "t1600.002": {
+        "name": "Disable Crypto Hardware",
+        "description": "Adversaries disable a network device\u2019s dedicated hardware encryption, which may enable them to leverage weaknesses in software encryption in order to reduce the effort involved in collecting, manipulating, and exfiltrating transmitted data."
+    },
+    "t1542": {
+        "name": "Pre-OS Boot",
+        "description": "Adversaries may abuse Pre-OS Boot mechanisms as a way to establish persistence on a system."
+    },
+    "t1064": {
+        "name": "Scripting",
+        "description": "**This technique has been deprecated."
+    },
+    "t1612": {
+        "name": "Build Image on Host",
+        "description": "Adversaries may build a container image directly on a host to bypass defenses that monitor for the retrieval of malicious images from a public registry."
+    },
+    "t1051": {
+        "name": "Shared Webroot",
+        "description": "**This technique has been deprecated and should no longer be used."
+    },
+    "t1055.002": {
+        "name": "Portable Executable Injection",
+        "description": "Adversaries may inject portable executables (PE) into processes in order to evade process-based defenses as well as possibly elevate privileges."
+    },
+    "t1218.012": {
+        "name": "Verclsid",
+        "description": "Adversaries may abuse verclsid."
+    },
+    "t1586": {
+        "name": "Compromise Accounts",
+        "description": "Adversaries may compromise accounts with services that can be used during targeting."
+    },
+    "t1569.001": {
+        "name": "Launchctl",
+        "description": "Adversaries may abuse launchctl to execute commands or programs."
+    },
+    "t1584.005": {
+        "name": "Botnet",
+        "description": "Adversaries may compromise numerous third-party systems to form a botnet\u00a0that can be used during targeting."
+    },
+    "t1059.008": {
+        "name": "Network Device CLI",
+        "description": "Adversaries may abuse scripting or built-in command line interpreters (CLI) on network devices to execute malicious command and payloads."
+    },
+    "t1552.003": {
+        "name": "Shell History",
+        "description": "Adversaries may search the command history on compromised systems for insecurely stored credentials."
+    },
+    "t1562.010": {
+        "name": "Downgrade Attack",
+        "description": "Adversaries may downgrade or use a version of system features that may be outdated, vulnerable, and/or does not support updated security controls."
+    },
+    "t1559.003": {
+        "name": "XPC Services",
+        "description": "Adversaries can provide malicious content to an XPC service daemon for local code execution."
+    },
+    "t1497": {
+        "name": "Virtualization/Sandbox Evasion",
+        "description": "Adversaries may employ various means to detect and avoid virtualization and analysis environments."
+    },
+    "t1102": {
+        "name": "Web Service",
+        "description": "Adversaries may use an existing, legitimate external Web service as a means for relaying data to/from a compromised system."
+    },
+    "t1552.001": {
+        "name": "Credentials In Files",
+        "description": "Adversaries may search local file systems and remote file shares for files containing insecurely stored credentials."
+    },
+    "t1568.003": {
+        "name": "DNS Calculation",
+        "description": "Adversaries may perform calculations on addresses returned in DNS results to determine which port and IP address to use for command and control, rather than relying on a predetermined port number or the actual returned IP address."
+    },
+    "t1218.005": {
+        "name": "Mshta",
+        "description": "Adversaries may abuse mshta."
+    },
+    "t1547.015": {
+        "name": "Login Items",
+        "description": "Adversaries may add login items to execute upon user login to gain persistence or escalate privileges."
+    },
+    "t1608": {
+        "name": "Stage Capabilities",
+        "description": "Adversaries may upload, install, or otherwise set up capabilities that can be used during targeting."
+    },
+    "t1608.005": {
+        "name": "Link Target",
+        "description": "Adversaries may put in place resources that are referenced by a link that can be used during targeting."
+    },
+    "t1104": {
+        "name": "Multi-Stage Channels",
+        "description": "Adversaries may create multiple stages for command and control that are employed under different conditions or for certain functions."
+    },
+    "t1657": {
+        "name": "Financial Theft",
+        "description": "Adversaries may steal monetary resources from targets through extortion, social engineering, technical theft, or other methods aimed at their own financial gain at the expense of the availability of these resources for victims."
+    },
+    "t1480": {
+        "name": "Execution Guardrails",
+        "description": "Adversaries may use execution guardrails to constrain execution or actions based on adversary supplied and environment specific conditions that are expected to be present on the target."
+    },
+    "t1619": {
+        "name": "Cloud Storage Object Discovery",
+        "description": "Adversaries may enumerate objects in cloud storage infrastructure."
+    },
+    "t1606.001": {
+        "name": "Web Cookies",
+        "description": "Adversaries may forge web cookies that can be used to gain access to web applications or Internet services."
+    },
+    "t1654": {
+        "name": "Log Enumeration",
+        "description": "Adversaries may enumerate system and service logs to find useful data."
+    },
+    "t1134.001": {
+        "name": "Token Impersonation/Theft",
+        "description": "Adversaries may duplicate then impersonate another user's existing token to escalate privileges and bypass access controls."
+    },
+    "t1567.001": {
+        "name": "Exfiltration to Code Repository",
+        "description": "Adversaries may exfiltrate data to a code repository rather than over their primary command and control channel."
+    },
+    "t1021.007": {
+        "name": "Cloud Services",
+        "description": "Adversaries may log into accessible cloud services within a compromised environment using [Valid Accounts](https://attack."
+    },
+    "t1205.001": {
+        "name": "Port Knocking",
+        "description": "Adversaries may use port knocking to hide open ports used for persistence or command and control."
+    },
+    "t1027.012": {
+        "name": "LNK Icon Smuggling",
+        "description": "Adversaries may smuggle commands to download malicious payloads past content filters by hiding them within otherwise seemingly benign windows shortcut files."
+    },
+    "t1583.006": {
+        "name": "Web Services",
+        "description": "Adversaries may register for web services\u00a0that can be used during targeting."
+    },
+    "t1528": {
+        "name": "Steal Application Access Token",
+        "description": "Adversaries can steal application access tokens as a means of acquiring credentials to access remote systems and resources."
+    },
+    "t1598.002": {
+        "name": "Spearphishing Attachment",
+        "description": "Adversaries may send spearphishing messages with a malicious attachment to elicit sensitive information that can be used during targeting."
+    },
+    "t1098.001": {
+        "name": "Additional Cloud Credentials",
+        "description": "Adversaries may add adversary-controlled credentials to a cloud account to maintain persistent access to victim accounts and instances within the environment."
+    },
+    "t1204": {
+        "name": "User Execution",
+        "description": "An adversary may rely upon specific actions by a user in order to gain execution."
+    },
+    "t1491.001": {
+        "name": "Internal Defacement",
+        "description": "An adversary may deface systems internal to an organization in an attempt to intimidate or mislead users, thus discrediting the integrity of the systems."
+    },
+    "t1564.002": {
+        "name": "Hidden Users",
+        "description": "Adversaries may use hidden users to hide the presence of user accounts they create or modify."
+    },
+    "t1134.003": {
+        "name": "Make and Impersonate Token",
+        "description": "Adversaries may make new tokens and impersonate users to escalate privileges and bypass access controls."
+    },
+    "t1552.006": {
+        "name": "Group Policy Preferences",
+        "description": "Adversaries may attempt to find unsecured credentials in Group Policy Preferences (GPP)."
+    },
+    "t1196": {
+        "name": "Control Panel Items",
+        "description": "Windows Control Panel items are utilities that allow users to view and adjust computer settings."
+    },
+    "t1048.002": {
+        "name": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+        "description": "Adversaries may steal data by exfiltrating it over an asymmetrically encrypted network protocol other than that of the existing command and control channel."
+    },
+    "t1087.004": {
+        "name": "Cloud Account",
+        "description": "Adversaries may attempt to get a listing of cloud accounts."
+    },
+    "t1683.002": {
+        "name": "Audio-Visual Content",
+        "description": "Adversaries may create or manipulate audio, image, and video content to support targeting and malicious operations."
+    },
+    "t1057": {
+        "name": "Process Discovery",
+        "description": "Adversaries may attempt to get information about running processes on a system."
+    },
+    "t1562.003": {
+        "name": "Impair Command History Logging",
+        "description": "Adversaries may impair command history logging to hide commands they run on a compromised system."
+    },
+    "t1053.004": {
+        "name": "Launchd",
+        "description": "This technique is deprecated due to the inaccurate usage."
+    },
+    "t1556.008": {
+        "name": "Network Provider DLL",
+        "description": "Adversaries may register malicious network provider dynamic link libraries (DLLs) to capture cleartext user credentials during the authentication process."
+    },
+    "t1546.003": {
+        "name": "Windows Management Instrumentation Event Subscription",
+        "description": "Adversaries may establish persistence and elevate privileges by executing malicious content triggered by a Windows Management Instrumentation (WMI) event subscription."
+    },
+    "t1596.004": {
+        "name": "CDNs",
+        "description": "Adversaries may search content delivery network (CDN) data about victims that can be used during targeting."
+    },
+    "t1497.002": {
+        "name": "User Activity Based Checks",
+        "description": "Adversaries may employ various user activity checks to detect and avoid virtualization and analysis environments."
+    },
+    "t1141": {
+        "name": "Input Prompt",
+        "description": "When programs are executed that need additional privileges than are present in the current user context, it is common for the operating system to prompt the user for proper credentials to authorize the elevated privileges for the task (ex: [Bypass User Account Control](https://attack."
+    },
+    "t1496.004": {
+        "name": "Cloud Service Hijacking",
+        "description": "Adversaries may leverage compromised software-as-a-service (SaaS) applications to complete resource-intensive tasks, which may impact hosted service availability."
+    },
+    "t1585.003": {
+        "name": "Cloud Accounts",
+        "description": "Adversaries may create accounts with cloud providers that can be used during targeting."
+    },
+    "t1072": {
+        "name": "Software Deployment Tools",
+        "description": "Adversaries may gain access to and use centralized software suites installed within an enterprise to execute commands and move laterally through the network."
+    },
+    "t1041": {
+        "name": "Exfiltration Over C2 Channel",
+        "description": "Adversaries may steal data by exfiltrating it over an existing command and control channel."
+    },
+    "t1134.004": {
+        "name": "Parent PID Spoofing",
+        "description": "Adversaries may spoof the parent process identifier (PPID) of a new process to evade process-monitoring defenses or to elevate privileges."
+    },
+    "t1591": {
+        "name": "Gather Victim Org Information",
+        "description": "Adversaries may gather information about the victim's organization that can be used during targeting."
+    },
+    "t1060": {
+        "name": "Registry Run Keys / Startup Folder",
+        "description": "Adversaries may achieve persistence by adding a program to a startup folder or referencing it with a Registry run key."
+    },
+    "t1606": {
+        "name": "Forge Web Credentials",
+        "description": "Adversaries may forge credential materials that can be used to gain access to web applications or Internet services."
+    },
+    "t1621": {
+        "name": "Multi-Factor Authentication Request Generation",
+        "description": "Adversaries may attempt to bypass multi-factor authentication (MFA) mechanisms and gain access to accounts by generating MFA requests sent to users."
+    },
+    "t1554": {
+        "name": "Compromise Host Software Binary",
+        "description": "Adversaries may modify host software binaries to establish persistent access to systems."
+    },
+    "t1552.008": {
+        "name": "Chat Messages",
+        "description": "Adversaries may directly collect unsecured credentials stored or passed through user communication services."
+    },
+    "t1059.001": {
+        "name": "PowerShell",
+        "description": "Adversaries may abuse PowerShell commands and scripts for execution."
+    },
+    "t1023": {
+        "name": "Shortcut Modification",
+        "description": "Shortcuts or symbolic links are ways of referencing other files or programs that will be opened or executed when the shortcut is clicked or executed by a system startup process."
+    },
+    "t1546.001": {
+        "name": "Change Default File Association",
+        "description": "Adversaries may establish persistence by executing malicious content triggered by a file type association."
+    },
+    "t1055.014": {
+        "name": "VDSO Hijacking",
+        "description": "Adversaries may inject malicious code into processes via VDSO hijacking in order to evade process-based defenses as well as possibly elevate privileges."
+    },
+    "t1026": {
+        "name": "Multiband Communication",
+        "description": "**This technique has been deprecated and should no longer be used."
+    },
+    "t1071.002": {
+        "name": "File Transfer Protocols",
+        "description": "Adversaries may communicate using application layer protocols associated with transferring files to avoid detection/network filtering by blending in with existing traffic."
+    },
+    "t1679": {
+        "name": "Selective Exclusion",
+        "description": "Adversaries may intentionally exclude certain files, folders, directories, file types, or system components from encryption or tampering during a ransomware or malicious payload execution."
+    },
+    "t1122": {
+        "name": "Component Object Model Hijacking",
+        "description": "The Component Object Model (COM) is a system within Windows to enable interaction between software components through the operating system."
+    },
+    "t1015": {
+        "name": "Accessibility Features",
+        "description": "Windows contains accessibility features that may be launched with a key combination before a user has logged in (for example, when the user is on the Windows logon screen)."
+    },
+    "t1212": {
+        "name": "Exploitation for Credential Access",
+        "description": "Adversaries may exploit software vulnerabilities in an attempt to collect credentials."
+    },
+    "t1546.014": {
+        "name": "Emond",
+        "description": "Adversaries may gain persistence and elevate privileges by executing malicious content triggered by the Event Monitor Daemon (emond)."
+    },
+    "t1102.003": {
+        "name": "One-Way Communication",
+        "description": "Adversaries may use an existing, legitimate external Web service as a means for sending commands to a compromised system without receiving return output over the Web service channel."
+    },
+    "t1590": {
+        "name": "Gather Victim Network Information",
+        "description": "Adversaries may gather information about the victim's networks that can be used during targeting."
+    },
+    "t1210": {
+        "name": "Exploitation of Remote Services",
+        "description": "Adversaries may exploit remote services to gain unauthorized access to internal systems once inside of a network."
+    },
+    "t1502": {
+        "name": "Parent PID Spoofing",
+        "description": "Adversaries may spoof the parent process identifier (PPID) of a new process to evade process-monitoring defenses or to elevate privileges."
+    },
+    "t1142": {
+        "name": "Keychain",
+        "description": "Keychains are the built-in way for macOS to keep track of users' passwords and credentials for many services and features such as WiFi passwords, websites, secure notes, certificates, and Kerberos."
+    },
+    "t1534": {
+        "name": "Internal Spearphishing",
+        "description": "After they already have access to accounts or systems within the environment, adversaries may use internal spearphishing to gain access to additional information or compromise other users within the same organization."
+    },
+    "t1169": {
+        "name": "Sudo",
+        "description": "The sudoers file, <code>/etc/sudoers</code>, describes which users can run which commands and from which terminals."
+    },
+    "t1574.010": {
+        "name": "Services File Permissions Weakness",
+        "description": "Adversaries may execute their own malicious payloads by hijacking the binaries used by services."
+    },
+    "t1547.001": {
+        "name": "Registry Run Keys / Startup Folder",
+        "description": "Adversaries may achieve persistence by adding a program to a startup folder or referencing it with a Registry run key."
+    },
+    "t1199": {
+        "name": "Trusted Relationship",
+        "description": "Adversaries may breach or otherwise leverage organizations who have access to intended victims."
+    },
+    "t1136.003": {
+        "name": "Cloud Account",
+        "description": "Adversaries may create a cloud account to maintain access to victim systems."
+    },
+    "t1069.001": {
+        "name": "Local Groups",
+        "description": "Adversaries may attempt to find local system groups and permission settings."
+    },
+    "t1149": {
+        "name": "LC_MAIN Hijacking",
+        "description": "**This technique has been deprecated and should no longer be used."
+    },
+    "t1593": {
+        "name": "Search Open Websites/Domains",
+        "description": "Adversaries may search freely available websites and/or domains for information about victims that can be used during targeting."
+    },
+    "t1562.013": {
+        "name": "Disable or Modify Network Device Firewall",
+        "description": "Adversaries may disable network device-based firewall mechanisms entirely or add, delete, or modify particular rules in order to bypass controls limiting network usage."
+    },
+    "t1098": {
+        "name": "Account Manipulation",
+        "description": "Adversaries may manipulate accounts to maintain and/or elevate access to victim systems."
+    },
+    "t1170": {
+        "name": "Mshta",
+        "description": "Mshta."
+    },
+    "t1048": {
+        "name": "Exfiltration Over Alternative Protocol",
+        "description": "Adversaries may steal data by exfiltrating it over a different protocol than that of the existing command and control channel."
+    },
+    "t1547.006": {
+        "name": "Kernel Modules and Extensions",
+        "description": "Adversaries may modify the kernel to automatically execute programs on system boot."
+    },
+    "t1678": {
+        "name": "Delay Execution",
+        "description": "Adversaries may employ various time-based methods to evade detection and analysis."
+    },
+    "t1056.002": {
+        "name": "GUI Input Capture",
+        "description": "Adversaries may mimic common operating system GUI components to prompt users for credentials with a seemingly legitimate prompt."
+    },
+    "t1097": {
+        "name": "Pass the Ticket",
+        "description": "Pass the ticket (PtT) is a method of authenticating to a system using Kerberos tickets without having access to an account's password."
+    },
+    "t1686.002": {
+        "name": "Network Device Firewall",
+        "description": "Adversaries may disable network device-based firewall mechanisms entirely or add, delete, or modify particular rules in order to bypass controls limiting network usage."
+    },
+    "t1588.002": {
+        "name": "Tool",
+        "description": "Adversaries may buy, steal, or download software tools that can be used during targeting."
+    },
+    "t1052.001": {
+        "name": "Exfiltration over USB",
+        "description": "Adversaries may attempt to exfiltrate data over a USB connected physical device."
+    },
+    "t1574.013": {
+        "name": "KernelCallbackTable",
+        "description": "Adversaries may abuse the <code>KernelCallbackTable</code> of a process to hijack its execution flow in order to run their own payloads."
+    },
+    "t1597": {
+        "name": "Search Closed Sources",
+        "description": "Adversaries may search and gather information about victims from closed (e."
+    },
+    "t1053.006": {
+        "name": "Systemd Timers",
+        "description": "Adversaries may abuse systemd timers to perform task scheduling for initial or recurring execution of malicious code."
+    },
+    "t1566": {
+        "name": "Phishing",
+        "description": "Adversaries may send phishing messages to gain access to victim systems."
+    },
+    "t1061": {
+        "name": "Graphical User Interface",
+        "description": "**This technique has been deprecated."
+    },
+    "t1542.004": {
+        "name": "ROMMONkit",
+        "description": "Adversaries may abuse the ROM Monitor (ROMMON) by loading an unauthorized firmware with adversary code to provide persistent access and manipulate device behavior that is difficult to detect."
+    },
+    "t1218.001": {
+        "name": "Compiled HTML File",
+        "description": "Adversaries may abuse Compiled HTML files (."
+    },
+    "t1496.001": {
+        "name": "Compute Hijacking",
+        "description": "Adversaries may leverage the compute resources of co-opted systems to complete resource-intensive tasks, which may impact system and/or hosted service availability."
+    },
+    "t1070.005": {
+        "name": "Network Share Connection Removal",
+        "description": "Adversaries may remove share connections that are no longer useful in order to clean up traces of their operation."
+    },
+    "t1090.003": {
+        "name": "Multi-hop Proxy",
+        "description": "Adversaries may chain together multiple proxies to disguise the source of malicious traffic."
+    },
+    "t1110": {
+        "name": "Brute Force",
+        "description": "Adversaries may use brute force techniques to gain access to accounts when passwords are unknown or when password hashes are obtained."
+    },
+    "t1059.004": {
+        "name": "Unix Shell",
+        "description": "Adversaries may abuse Unix shell commands and scripts for execution."
+    },
+    "t1137.003": {
+        "name": "Outlook Forms",
+        "description": "Adversaries may abuse Microsoft Outlook forms to obtain persistence on a compromised system."
+    },
+    "t1219.003": {
+        "name": "Remote Access Hardware",
+        "description": "An adversary may use legitimate remote access hardware to establish an interactive command and control channel to target systems within networks."
+    },
+    "t1157": {
+        "name": "Dylib Hijacking",
+        "description": "macOS and OS X use a common method to look for required dynamic libraries (dylib) to load into a program based on search paths."
+    },
+    "t1562.001": {
+        "name": "Disable or Modify Tools",
+        "description": "Adversaries may modify and/or disable security tools to avoid possible detection of their malware/tools and activities."
+    },
+    "t1565": {
+        "name": "Data Manipulation",
+        "description": "Adversaries may insert, delete, or manipulate data in order to influence external outcomes or hide activity, thus threatening the integrity of the data."
+    },
+    "t1559": {
+        "name": "Inter-Process Communication",
+        "description": "Adversaries may abuse inter-process communication (IPC) mechanisms for local code or command execution."
+    },
+    "t1001": {
+        "name": "Data Obfuscation",
+        "description": "Adversaries may obfuscate command and control traffic to make it more difficult to detect."
+    },
+    "t1039": {
+        "name": "Data from Network Shared Drive",
+        "description": "Adversaries may search network shares on computers they have compromised to find files of interest."
+    },
+    "t1584.006": {
+        "name": "Web Services",
+        "description": "Adversaries may compromise access to third-party web services\u00a0that can be used during targeting."
+    },
+    "t1601": {
+        "name": "Modify System Image",
+        "description": "Adversaries may make changes to the operating system of embedded network devices to weaken defenses and provide new capabilities for themselves."
+    },
+    "t1574": {
+        "name": "Hijack Execution Flow",
+        "description": "Adversaries may execute their own malicious payloads by hijacking the way operating systems run programs."
+    },
+    "t1036.012": {
+        "name": "Browser Fingerprint",
+        "description": "Adversaries may attempt to blend in with legitimate traffic by spoofing browser and system attributes like operating system, system language, platform, user-agent string, resolution, time zone, etc."
+    },
+    "t1059.011": {
+        "name": "Lua",
+        "description": "Adversaries may abuse Lua commands and scripts for execution."
+    },
+    "t1027.005": {
+        "name": "Indicator Removal from Tools",
+        "description": "Adversaries may remove indicators from tools if they believe their malicious tool was detected, quarantined, or otherwise curtailed."
+    },
+    "t1204.003": {
+        "name": "Malicious Image",
+        "description": "Adversaries may rely on a user running a malicious image to facilitate execution."
+    },
+    "t1543.005": {
+        "name": "Container Service",
+        "description": "Adversaries may create or modify container or container cluster management tools that run as daemons, agents, or services on individual hosts."
+    },
+    "t1078": {
+        "name": "Valid Accounts",
+        "description": "Adversaries may obtain and abuse credentials of existing accounts as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion."
+    },
+    "t1571": {
+        "name": "Non-Standard Port",
+        "description": "Adversaries may communicate using a protocol and port pairing that are typically not associated."
+    },
+    "t1585.001": {
+        "name": "Social Media Accounts",
+        "description": "Adversaries may create and cultivate social media accounts that can be used during targeting."
+    },
+    "t1073": {
+        "name": "DLL Side-Loading",
+        "description": "Programs may specify DLLs that are loaded at runtime."
+    },
+    "t1055.012": {
+        "name": "Process Hollowing",
+        "description": "Adversaries may inject malicious code into suspended and hollowed processes in order to evade process-based defenses."
+    },
+    "t1068": {
+        "name": "Exploitation for Privilege Escalation",
+        "description": "Adversaries may exploit software vulnerabilities in an attempt to elevate privileges."
+    },
+    "t1564.009": {
+        "name": "Resource Forking",
+        "description": "Adversaries may abuse resource forks to hide malicious code or executables to evade detection and bypass security applications."
+    },
+    "t1531": {
+        "name": "Account Access Removal",
+        "description": "Adversaries may interrupt availability of system and network resources by inhibiting access to accounts utilized by legitimate users."
+    },
+    "t1110.004": {
+        "name": "Credential Stuffing",
+        "description": "Adversaries may use credentials obtained from breach dumps of unrelated accounts to gain access to target accounts through credential overlap."
+    },
+    "t1208": {
+        "name": "Kerberoasting",
+        "description": "Service principal names (SPNs) are used to uniquely identify each instance of a Windows service."
+    },
+    "t1027": {
+        "name": "Obfuscated Files or Information",
+        "description": "Adversaries may attempt to make an executable or file difficult to discover or analyze by encrypting, encoding, or otherwise obfuscating its contents on the system or in transit."
+    },
+    "t1556.006": {
+        "name": "Multi-Factor Authentication",
+        "description": "Adversaries may disable or modify multi-factor authentication (MFA) mechanisms to enable persistent access to compromised accounts."
+    },
+    "t1114.002": {
+        "name": "Remote Email Collection",
+        "description": "Adversaries may target an Exchange server, Office 365, or Google Workspace to collect sensitive information."
+    },
+    "t1505.004": {
+        "name": "IIS Components",
+        "description": "Adversaries may install malicious components that run on Internet Information Services (IIS) web servers to establish persistence."
+    },
+    "t1036.001": {
+        "name": "Invalid Code Signature",
+        "description": "Adversaries may attempt to mimic features of valid code signatures to increase the chance of deceiving a user, analyst, or tool."
+    },
+    "t1683": {
+        "name": "Generate Content",
+        "description": "Adversaries may create or generate content to support targeting and operations."
+    },
+    "t1564.006": {
+        "name": "Run Virtual Instance",
+        "description": "Adversaries may carry out malicious operations using a virtual instance to avoid detection."
+    },
+    "t1154": {
+        "name": "Trap",
+        "description": "The <code>trap</code> command allows programs and shells to specify commands that will be executed upon receiving interrupt signals."
+    },
+    "t1027.014": {
+        "name": "Polymorphic Code",
+        "description": "Adversaries may utilize polymorphic code (also known as metamorphic or mutating code) to evade detection."
+    },
+    "t1201": {
+        "name": "Password Policy Discovery",
+        "description": "Adversaries may attempt to access detailed information about the password policy used within an enterprise network or cloud environment."
+    },
+    "t1546": {
+        "name": "Event Triggered Execution",
+        "description": "Adversaries may establish persistence and/or elevate privileges using system mechanisms that trigger execution based on specific events."
+    },
+    "t1546.004": {
+        "name": "Unix Shell Configuration Modification",
+        "description": "Adversaries may establish persistence through executing malicious commands triggered by a user\u2019s shell."
+    },
+    "t1187": {
+        "name": "Forced Authentication",
+        "description": "Adversaries may gather credential material by invoking or forcing a user to automatically provide authentication information through a mechanism in which they can intercept."
+    },
+    "t1134.005": {
+        "name": "SID-History Injection",
+        "description": "Adversaries may use SID-History Injection to escalate privileges and bypass access controls."
+    },
+    "t1599": {
+        "name": "Network Boundary Bridging",
+        "description": "Adversaries may bridge network boundaries by compromising perimeter network devices or internal devices responsible for network segmentation."
+    },
+    "t1486": {
+        "name": "Data Encrypted for Impact",
+        "description": "Adversaries may encrypt data on target systems or on large numbers of systems in a network to interrupt availability to system and network resources."
+    },
+    "t1488": {
+        "name": "Disk Content Wipe",
+        "description": "Adversaries may erase the contents of storage devices on specific systems as well as large numbers of systems in a network to interrupt availability to system and network resources."
+    },
+    "t1690": {
+        "name": "Prevent Command History Logging",
+        "description": "Adversaries may impair command history logging to hide commands they run on a compromised system."
+    },
+    "t1553": {
+        "name": "Subvert Trust Controls",
+        "description": "Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs."
+    },
+    "t1548.004": {
+        "name": "Elevated Execution with Prompt",
+        "description": "Adversaries may leverage the <code>AuthorizationExecuteWithPrivileges</code> API to escalate privileges by prompting the user for credentials."
+    },
+    "t1592.003": {
+        "name": "Firmware",
+        "description": "Adversaries may gather information about the victim's host firmware that can be used during targeting."
+    },
+    "t1573": {
+        "name": "Encrypted Channel",
+        "description": "Adversaries may employ an encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol."
+    },
+    "t1174": {
+        "name": "Password Filter DLL",
+        "description": "Windows password filters are password policy enforcement mechanisms for both domain and local accounts."
+    },
+    "t1547.002": {
+        "name": "Authentication Package",
+        "description": "Adversaries may abuse authentication packages to execute DLLs when the system boots."
+    },
+    "t1218.010": {
+        "name": "Regsvr32",
+        "description": "Adversaries may abuse Regsvr32."
+    },
+    "t1002": {
+        "name": "Data Compressed",
+        "description": "An adversary may compress data (e."
+    },
+    "t1567.003": {
+        "name": "Exfiltration to Text Storage Sites",
+        "description": "Adversaries may exfiltrate data to text storage sites instead of their primary command and control channel."
+    },
+    "t1081": {
+        "name": "Credentials in Files",
+        "description": "Adversaries may search local file systems and remote file shares for files containing passwords."
+    },
+    "t1592.002": {
+        "name": "Software",
+        "description": "Adversaries may gather information about the victim's host software that can be used during targeting."
+    },
+    "t1128": {
+        "name": "Netsh Helper DLL",
+        "description": "Netsh."
+    },
+    "t1056": {
+        "name": "Input Capture",
+        "description": "Adversaries may use methods of capturing user input to obtain credentials or collect information."
+    },
+    "t1566.004": {
+        "name": "Spearphishing Voice",
+        "description": "Adversaries may use voice communications to ultimately gain access to victim systems."
+    },
+    "t1587.004": {
+        "name": "Exploits",
+        "description": "Adversaries may develop exploits that can be used during targeting."
+    },
+    "t1685": {
+        "name": "Disable or Modify Tools",
+        "description": "Adversaries may disable, degrade, or tamper with security tools or applications (e."
+    },
+    "t1593.001": {
+        "name": "Social Media",
+        "description": "Adversaries may search social media for information about victims that can be used during targeting."
+    },
+    "t1213.004": {
+        "name": "Customer Relationship Management Software",
+        "description": "Adversaries may leverage Customer Relationship Management (CRM) software to mine valuable information."
+    },
+    "t1546.015": {
+        "name": "Component Object Model Hijacking",
+        "description": "Adversaries may establish persistence by executing malicious content triggered by hijacked references to Component Object Model (COM) objects."
+    },
+    "t1589.001": {
+        "name": "Credentials",
+        "description": "Adversaries may gather credentials that can be used during targeting."
+    },
+    "t1195.002": {
+        "name": "Compromise Software Supply Chain",
+        "description": "Adversaries may manipulate application software prior to receipt by a final consumer for the purpose of data or system compromise."
+    },
+    "t1036.003": {
+        "name": "Rename Legitimate Utilities",
+        "description": "Adversaries may rename legitimate / system utilities to try to evade security mechanisms concerning the usage of those utilities."
+    },
+    "t1102.002": {
+        "name": "Bidirectional Communication",
+        "description": "Adversaries may use an existing, legitimate external Web service as a means for sending commands to and receiving output from a compromised system over the Web service channel."
+    },
+    "t1203": {
+        "name": "Exploitation for Client Execution",
+        "description": "Adversaries may exploit software vulnerabilities in client applications to execute code."
+    },
+    "t1595.003": {
+        "name": "Wordlist Scanning",
+        "description": "Adversaries may iteratively probe infrastructure using brute-forcing and crawling techniques."
+    },
+    "t1667": {
+        "name": "Email Bombing",
+        "description": "Adversaries may flood targeted email addresses with an overwhelming volume of messages."
+    },
+    "t1562.011": {
+        "name": "Spoof Security Alerting",
+        "description": "Adversaries may spoof security alerting from tools, presenting false evidence to impair defenders\u2019 awareness of malicious activity."
+    },
+    "t1137.004": {
+        "name": "Outlook Home Page",
+        "description": "Adversaries may abuse Microsoft Outlook's Home Page feature to obtain persistence on a compromised system."
+    },
+    "t1573.002": {
+        "name": "Asymmetric Cryptography",
+        "description": "Adversaries may employ a known asymmetric encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol."
+    },
+    "t1567.002": {
+        "name": "Exfiltration to Cloud Storage",
+        "description": "Adversaries may exfiltrate data to a cloud storage service rather than over their primary command and control channel."
+    },
+    "t1570": {
+        "name": "Lateral Tool Transfer",
+        "description": "Adversaries may transfer tools or other files between systems in a compromised environment."
+    },
+    "t1574.009": {
+        "name": "Path Interception by Unquoted Path",
+        "description": "Adversaries may execute their own malicious payloads by hijacking vulnerable file path references."
+    },
+    "t1608.003": {
+        "name": "Install Digital Certificate",
+        "description": "Adversaries may install SSL/TLS certificates that can be used during targeting."
+    },
+    "t1168": {
+        "name": "Local Job Scheduling",
+        "description": "On Linux and macOS systems, multiple methods are supported for creating pre-scheduled and periodic background jobs: cron, (Citation: Die."
+    },
+    "t1166": {
+        "name": "Setuid and Setgid",
+        "description": "When the setuid or setgid bits are set on Linux or macOS for an application, this means that the application will run with the privileges of the owning user or group respectively  (Citation: setuid man page)."
+    },
+    "t1037.005": {
+        "name": "Startup Items",
+        "description": "Adversaries may use startup items automatically executed at boot initialization to establish persistence."
+    },
+    "t1100": {
+        "name": "Web Shell",
+        "description": "A Web shell is a Web script that is placed on an openly accessible Web server to allow an adversary to use the Web server as a gateway into a network."
+    },
+    "t1186": {
+        "name": "Process Doppelg\u00e4nging",
+        "description": "Windows Transactional NTFS (TxF) was introduced in Vista as a method to perform safe file operations."
+    },
+    "t1184": {
+        "name": "SSH Hijacking",
+        "description": "Secure Shell (SSH) is a standard means of remote access on Linux and macOS systems."
+    },
+    "t1614.001": {
+        "name": "System Language Discovery",
+        "description": "Adversaries may attempt to gather information about the system language of a victim in order to infer the geographical location of that host."
+    },
+    "t1095": {
+        "name": "Non-Application Layer Protocol",
+        "description": "Adversaries may use an OSI non-application layer protocol for communication between host and C2 server or among infected hosts within a network."
+    },
+    "t1075": {
+        "name": "Pass the Hash",
+        "description": "Pass the hash (PtH) is a method of authenticating as a user without having access to the user's cleartext password."
+    },
+    "t1059.013": {
+        "name": "Container CLI/API",
+        "description": "Adversaries may abuse built-in CLI tools or API calls to execute malicious commands in containerized environments."
+    },
+    "t1027.003": {
+        "name": "Steganography",
+        "description": "Adversaries may use steganography techniques in order to prevent the detection of hidden information."
+    },
+    "t1584.002": {
+        "name": "DNS Server",
+        "description": "Adversaries may compromise third-party DNS servers that can be used during targeting."
+    },
+    "t1671": {
+        "name": "Cloud Application Integration",
+        "description": "Adversaries may achieve persistence by leveraging OAuth application integrations in a software-as-a-service environment."
+    },
+    "t1001.003": {
+        "name": "Protocol or Service Impersonation",
+        "description": "Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts."
+    },
+    "t1012": {
+        "name": "Query Registry",
+        "description": "Adversaries may interact with the Windows Registry to gather information about the system, configuration, and installed software."
+    },
+    "t1030": {
+        "name": "Data Transfer Size Limits",
+        "description": "An adversary may exfiltrate data in fixed size chunks instead of whole files or limit packet sizes below certain thresholds."
+    },
+    "t1028": {
+        "name": "Windows Remote Management",
+        "description": "Windows Remote Management (WinRM) is the name of both a Windows service and a protocol that allows a user to interact with a remote system (e."
+    },
+    "t1550.004": {
+        "name": "Web Session Cookie",
+        "description": "Adversaries can use stolen session cookies to authenticate to web applications and services."
+    },
+    "t1078.002": {
+        "name": "Domain Accounts",
+        "description": "Adversaries may obtain and abuse credentials of a domain account as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion."
+    },
+    "t1218.009": {
+        "name": "Regsvcs/Regasm",
+        "description": "Adversaries may abuse Regsvcs and Regasm to proxy execution of code through a trusted Windows utility."
+    },
+    "t1034": {
+        "name": "Path Interception",
+        "description": "**This technique has been deprecated."
+    },
+    "t1546.018": {
+        "name": "Python Startup Hooks",
+        "description": "Adversaries may achieve persistence by leveraging Python\u2019s startup mechanisms, including path configuration (`."
+    },
+    "t1506": {
+        "name": "Web Session Cookie",
+        "description": "Adversaries can use stolen session cookies to authenticate to web applications and services."
+    },
+    "t1553.004": {
+        "name": "Install Root Certificate",
+        "description": "Adversaries may install a root certificate on a compromised system to avoid warnings when connecting to adversary controlled web servers."
+    },
+    "t1037.003": {
+        "name": "Network Logon Script",
+        "description": "Adversaries may use network logon scripts automatically executed at logon initialization to establish persistence."
+    },
+    "t1499": {
+        "name": "Endpoint Denial of Service",
+        "description": "Adversaries may perform Endpoint Denial of Service (DoS) attacks to degrade or block the availability of services to users."
+    },
+    "t1027.004": {
+        "name": "Compile After Delivery",
+        "description": "Adversaries may attempt to make payloads difficult to discover and analyze by delivering files to victims as uncompiled code."
+    },
+    "t1688": {
+        "name": "Safe Mode Boot",
+        "description": "Adversaries may abuse Windows safe mode to disable endpoint defenses."
+    },
+    "t1065": {
+        "name": "Uncommonly Used Port",
+        "description": "Adversaries may conduct C2 communications over a non-standard port to bypass proxies and firewalls that have been improperly configured."
+    },
+    "t1614": {
+        "name": "System Location Discovery",
+        "description": "\nAdversaries may gather information in an attempt to calculate the geographical location of a victim host."
+    },
+    "t1564.007": {
+        "name": "VBA Stomping",
+        "description": "Adversaries may hide malicious Visual Basic for Applications (VBA) payloads embedded within MS Office documents by replacing the VBA source code with benign data."
+    },
+    "t1197": {
+        "name": "BITS Jobs",
+        "description": "Adversaries may abuse BITS jobs to persistently execute code and perform various background tasks."
+    },
+    "t1127.001": {
+        "name": "MSBuild",
+        "description": "Adversaries may use MSBuild to proxy execution of code through a trusted Windows utility."
+    },
+    "t1656": {
+        "name": "Impersonation",
+        "description": "Adversaries may impersonate a trusted person or organization in order to persuade and trick a target into performing some action on their behalf."
+    },
+    "t1578.005": {
+        "name": "Modify Cloud Compute Configurations",
+        "description": "Adversaries may modify settings that directly affect the size, locations, and resources available to cloud compute infrastructure in order to evade defenses."
+    },
+    "t1088": {
+        "name": "Bypass User Account Control",
+        "description": "Windows User Account Control (UAC) allows a program to elevate its privileges to perform a task under administrator-level permissions by prompting the user for confirmation."
+    },
+    "t1494": {
+        "name": "Runtime Data Manipulation",
+        "description": "Adversaries may modify systems in order to manipulate the data as it is accessed and displayed to an end user."
+    },
+    "t1090.004": {
+        "name": "Domain Fronting",
+        "description": "Adversaries may take advantage of routing schemes in Content Delivery Networks (CDNs) and other services which host multiple domains to obfuscate the intended destination of HTTPS traffic or traffic tunneled through HTTPS."
+    },
+    "t1557.002": {
+        "name": "ARP Cache Poisoning",
+        "description": "Adversaries may poison Address Resolution Protocol (ARP) caches to position themselves between the communication of two or more networked devices."
+    },
+    "t1562.008": {
+        "name": "Disable or Modify Cloud Logs",
+        "description": "An adversary may disable or modify cloud logging capabilities and integrations to limit what data is collected on their activities and avoid detection."
+    },
+    "t1518.001": {
+        "name": "Security Software Discovery",
+        "description": "Adversaries may attempt to get a listing of security software, configurations, defensive tools, and sensors that are installed on a system or in a cloud environment."
+    },
+    "t1564.003": {
+        "name": "Hidden Window",
+        "description": "Adversaries may use hidden windows to conceal malicious activity from the plain sight of users."
+    },
+    "t1493": {
+        "name": "Transmitted Data Manipulation",
+        "description": "Adversaries may alter data en route to storage or other systems in order to manipulate external outcomes or hide activity."
+    },
+    "t1127.002": {
+        "name": "ClickOnce",
+        "description": "Adversaries may use ClickOnce applications (."
+    },
+    "t1059.006": {
+        "name": "Python",
+        "description": "Adversaries may abuse Python commands and scripts for execution."
+    },
+    "t1070.010": {
+        "name": "Relocate Malware",
+        "description": "Once a payload is delivered, adversaries may reproduce copies of the same malware on the victim system to remove evidence of their presence and/or avoid defenses."
+    },
+    "t1591.004": {
+        "name": "Identify Roles",
+        "description": "Adversaries may gather information about identities and roles within the victim organization that can be used during targeting."
+    },
+    "t1132": {
+        "name": "Data Encoding",
+        "description": "Adversaries may encode data to make the content of command and control traffic more difficult to detect."
+    },
+    "t1546.010": {
+        "name": "AppInit DLLs",
+        "description": "Adversaries may establish persistence and/or elevate privileges by executing malicious content triggered by AppInit DLLs loaded into processes."
+    },
+    "t1598": {
+        "name": "Phishing for Information",
+        "description": "Adversaries may send phishing messages to elicit sensitive information that can be used during targeting."
+    },
+    "t1496": {
+        "name": "Resource Hijacking",
+        "description": "Adversaries may leverage the resources of co-opted systems to complete resource-intensive tasks, which may impact system and/or hosted service availability."
+    },
+    "t1684.001": {
+        "name": "Impersonation",
+        "description": "Adversaries may impersonate a trusted person or organization in order to persuade and trick a target into performing some action on their behalf."
+    },
+    "t1585": {
+        "name": "Establish Accounts",
+        "description": "Adversaries may create and cultivate accounts with services that can be used during targeting."
+    },
+    "t1588": {
+        "name": "Obtain Capabilities",
+        "description": "Adversaries may buy and/or steal capabilities that can be used during targeting."
+    },
+    "t1546.002": {
+        "name": "Screensaver",
+        "description": "Adversaries may establish persistence by executing malicious content triggered by user inactivity."
+    },
+    "t1147": {
+        "name": "Hidden Users",
+        "description": "Every user account in macOS has a userID associated with it."
+    },
+    "t1556.009": {
+        "name": "Conditional Access Policies",
+        "description": "Adversaries may disable or modify conditional access policies to enable persistent access to compromised accounts."
+    },
+    "t1578.002": {
+        "name": "Create Cloud Instance",
+        "description": "An adversary may create a new instance or virtual machine (VM) within the compute service of a cloud account to evade defenses."
+    },
+    "t1500": {
+        "name": "Compile After Delivery",
+        "description": "Adversaries may attempt to make payloads difficult to discover and analyze by delivering files to victims as uncompiled code."
+    },
+    "t1555.006": {
+        "name": "Cloud Secrets Management Stores",
+        "description": "Adversaries may acquire credentials from cloud-native secret management solutions such as AWS Secrets Manager, GCP Secret Manager, Azure Key Vault, and Terraform Vault."
+    },
+    "t1213.003": {
+        "name": "Code Repositories",
+        "description": "Adversaries may leverage code repositories to collect valuable information."
+    },
+    "t1565.002": {
+        "name": "Transmitted Data Manipulation",
+        "description": "Adversaries may alter data en route to storage or other systems in order to manipulate external outcomes or hide activity, thus threatening the integrity of the data."
+    },
+    "t1003.008": {
+        "name": "/etc/passwd and /etc/shadow",
+        "description": "Adversaries may attempt to dump the contents of <code>/etc/passwd</code> and <code>/etc/shadow</code> to enable offline password cracking."
+    },
+    "t1543.001": {
+        "name": "Launch Agent",
+        "description": "Adversaries may create or modify launch agents to repeatedly execute malicious payloads as part of persistence."
+    },
+    "t1569": {
+        "name": "System Services",
+        "description": "Adversaries may abuse system services or daemons to execute commands or programs."
+    },
+    "t1059.003": {
+        "name": "Windows Command Shell",
+        "description": "Adversaries may abuse the Windows command shell for execution."
+    },
+    "t1055.009": {
+        "name": "Proc Memory",
+        "description": "Adversaries may inject malicious code into processes via the /proc filesystem in order to evade process-based defenses as well as possibly elevate privileges."
+    },
+    "t1223": {
+        "name": "Compiled HTML File",
+        "description": "Compiled HTML files (."
+    },
+    "t1650": {
+        "name": "Acquire Access",
+        "description": "Adversaries may purchase or otherwise acquire an existing access to a target system or network."
+    },
+    "t1601.001": {
+        "name": "Patch System Image",
+        "description": "Adversaries may modify the operating system of a network device to introduce new capabilities or weaken existing defenses."
+    },
+    "t1558.002": {
+        "name": "Silver Ticket",
+        "description": "Adversaries who have the password hash of a target service account (e."
+    },
+    "t1213": {
+        "name": "Data from Information Repositories",
+        "description": "Adversaries may leverage information repositories to mine valuable information."
+    },
+    "t1070.009": {
+        "name": "Clear Persistence",
+        "description": "Adversaries may clear artifacts associated with previously established persistence on a host system to remove evidence of their activity."
+    },
+    "t1059.012": {
+        "name": "Hypervisor CLI",
+        "description": "Adversaries may abuse hypervisor command line interpreters (CLIs) to execute malicious commands."
+    },
+    "t1146": {
+        "name": "Clear Command History",
+        "description": "In addition to clearing system logs, an adversary may clear the command history of a compromised account to conceal the actions undertaken during an intrusion."
+    },
+    "t1555.004": {
+        "name": "Windows Credential Manager",
+        "description": "Adversaries may acquire credentials from the Windows Credential Manager."
+    },
+    "t1036.010": {
+        "name": "Masquerade Account Name",
+        "description": "Adversaries may match or approximate the names of legitimate accounts to make newly created ones appear benign."
+    },
+    "t1519": {
+        "name": "Emond",
+        "description": "Adversaries may use Event Monitor Daemon (emond) to establish persistence by scheduling malicious commands to run on predictable event triggers."
+    },
+    "t1194": {
+        "name": "Spearphishing via Service",
+        "description": "Spearphishing via service is a specific variant of spearphishing."
+    },
+    "t1200": {
+        "name": "Hardware Additions",
+        "description": "Adversaries may physically introduce computer accessories, networking hardware, or other computing devices into a system or network that can be used as a vector to gain access."
+    },
+    "t1219.002": {
+        "name": "Remote Desktop Software",
+        "description": "An adversary may use legitimate desktop support software to establish an interactive command and control channel to target systems within networks."
+    },
+    "t1505": {
+        "name": "Server Software Component",
+        "description": "Adversaries may abuse legitimate extensible development features of servers to establish persistent access to systems."
+    },
+    "t1485": {
+        "name": "Data Destruction",
+        "description": "Adversaries may destroy data and files on specific systems or in large numbers on a network to interrupt availability to systems, services, and network resources."
+    },
+    "t1132.002": {
+        "name": "Non-Standard Encoding",
+        "description": "Adversaries may encode data with a non-standard data encoding system to make the content of command and control traffic more difficult to detect."
+    },
+    "t1556.001": {
+        "name": "Domain Controller Authentication",
+        "description": "Adversaries may patch the authentication process on a domain controller to bypass the typical authentication mechanisms and enable access to accounts."
+    },
+    "t1537": {
+        "name": "Transfer Data to Cloud Account",
+        "description": "Adversaries may exfiltrate data by transferring the data, including through sharing/syncing and creating backups of cloud environments, to another cloud account they control on the same service."
+    },
+    "t1027.006": {
+        "name": "HTML Smuggling",
+        "description": "Adversaries may smuggle data and files past content filters by hiding malicious payloads inside of seemingly benign HTML files."
+    },
+    "t1556.005": {
+        "name": "Reversible Encryption",
+        "description": "An adversary may abuse Active Directory authentication encryption properties to gain access to credentials on Windows systems."
+    },
+    "t1027.010": {
+        "name": "Command Obfuscation",
+        "description": "Adversaries may obfuscate content during command execution to impede detection."
+    },
+    "t1130": {
+        "name": "Install Root Certificate",
+        "description": "Root certificates are used in public key cryptography to identify a root certificate authority (CA)."
+    },
+    "t1022": {
+        "name": "Data Encrypted",
+        "description": "Data is encrypted before being exfiltrated in order to hide the information that is being exfiltrated from detection or to make the exfiltration less conspicuous upon inspection by a defender."
+    },
+    "t1070.004": {
+        "name": "File Deletion",
+        "description": "Adversaries may delete files left behind by the actions of their intrusion activity."
+    },
+    "t1189": {
+        "name": "Drive-by Compromise",
+        "description": "Adversaries may gain access to a system through a user visiting a website over the normal course of browsing."
+    },
+    "t1498": {
+        "name": "Network Denial of Service",
+        "description": "Adversaries may perform Network Denial of Service (DoS) attacks to degrade or block the availability of targeted resources to users."
+    },
+    "t1651": {
+        "name": "Cloud Administration Command",
+        "description": "Adversaries may abuse cloud management services to execute commands within virtual machines."
+    },
+    "t1546.016": {
+        "name": "Installer Packages",
+        "description": "Adversaries may establish persistence and elevate privileges by using an installer to trigger the execution of malicious content."
+    },
+    "t1595.001": {
+        "name": "Scanning IP Blocks",
+        "description": "Adversaries may scan victim IP blocks to gather information that can be used during targeting."
+    },
+    "t1158": {
+        "name": "Hidden Files and Directories",
+        "description": "To prevent normal users from accidentally changing special files on a system, most operating systems have the concept of a \u2018hidden\u2019 file."
+    },
+    "t1221": {
+        "name": "Template Injection",
+        "description": "Adversaries may create or modify references in user document templates to conceal malicious code or force authentication attempts."
+    },
+    "t1037.004": {
+        "name": "RC Scripts",
+        "description": "Adversaries may establish persistence by modifying RC scripts, which are executed during a Unix-like system\u2019s startup."
+    },
+    "t1134": {
+        "name": "Access Token Manipulation",
+        "description": "Adversaries may modify access tokens to operate under a different user or system security context to perform actions and bypass access controls."
+    },
+    "t1209": {
+        "name": "Time Providers",
+        "description": "The Windows Time service (W32Time) enables time synchronization across and within domains."
+    },
+    "t1111": {
+        "name": "Multi-Factor Authentication Interception",
+        "description": "Adversaries may target multi-factor authentication (MFA) mechanisms, (i."
+    },
+    "t1159": {
+        "name": "Launch Agent",
+        "description": "Per Apple\u2019s developer documentation, when a user logs in, a per-user launchd process is started which loads the parameters for each launch-on-demand user agent from the property list (plist) files found in <code>/System/Library/LaunchAgents</code>, <code>/Library/LaunchAgents</code>, and <code>$HOME/Library/LaunchAgents</code> (Citation: AppleDocs Launch Agent Daemons) (Citation: OSX Keydnap malware) (Citation: Antiquated Mac Malware)."
+    },
+    "t1027.002": {
+        "name": "Software Packing",
+        "description": "Adversaries may perform software packing or virtual machine software protection to conceal their code."
+    },
+    "t1584.007": {
+        "name": "Serverless",
+        "description": "Adversaries may compromise serverless cloud infrastructure, such as Cloudflare Workers, AWS Lambda functions, or Google Apps Scripts, that can be used during targeting."
+    },
+    "t1071.001": {
+        "name": "Web Protocols",
+        "description": "Adversaries may communicate using application layer protocols associated with web traffic to avoid detection/network filtering by blending in with existing traffic."
+    },
+    "t1059.005": {
+        "name": "Visual Basic",
+        "description": "Adversaries may abuse Visual Basic (VB) for execution."
+    },
+    "t1564.005": {
+        "name": "Hidden File System",
+        "description": "Adversaries may use a hidden file system to conceal malicious activity from users and security tools."
+    },
+    "t1543.002": {
+        "name": "Systemd Service",
+        "description": "Adversaries may create or modify systemd services to repeatedly execute malicious payloads as part of persistence."
+    },
+    "t1668": {
+        "name": "Exclusive Control",
+        "description": "Adversaries who successfully compromise a system may attempt to maintain persistence by \u201cclosing the door\u201d behind them  \u2013 in other words, by preventing other threat actors from initially accessing or maintaining a foothold on the same system."
+    },
+    "t1563.002": {
+        "name": "RDP Hijacking",
+        "description": "Adversaries may hijack a legitimate user\u2019s remote desktop session to move laterally within an environment."
+    },
+    "t1136": {
+        "name": "Create Account",
+        "description": "Adversaries may create an account to maintain access to victim systems."
+    },
+    "t1547.013": {
+        "name": "XDG Autostart Entries",
+        "description": "Adversaries may add or modify XDG Autostart Entries to execute malicious programs or commands when a user\u2019s desktop environment is loaded at login."
+    },
+    "t1584.004": {
+        "name": "Server",
+        "description": "Adversaries may compromise third-party servers that can be used during targeting."
+    },
+    "t1672": {
+        "name": "Email Spoofing",
+        "description": "Adversaries may fake, or spoof, a sender\u2019s identity by modifying the value of relevant email headers in order to establish contact with victims under false pretenses."
+    },
+    "t1526": {
+        "name": "Cloud Service Discovery",
+        "description": "An adversary may attempt to enumerate the cloud services running on a system after gaining access."
+    },
+    "t1204.004": {
+        "name": "Malicious Copy and Paste",
+        "description": "An adversary may rely upon a user copying and pasting code in order to gain execution."
+    },
+    "t1151": {
+        "name": "Space after Filename",
+        "description": "Adversaries can hide a program's true filetype by changing the extension of a file."
+    },
+    "t1018": {
+        "name": "Remote System Discovery",
+        "description": "Adversaries may attempt to get a listing of other systems by IP address, hostname, or other logical identifier on a network that may be used for Lateral Movement from the current system."
+    },
+    "t1046": {
+        "name": "Network Service Discovery",
+        "description": "Adversaries may attempt to get a listing of services running on remote hosts and local network infrastructure devices, including those that may be vulnerable to remote software exploitation."
+    },
+    "t1590.001": {
+        "name": "Domain Properties",
+        "description": "Adversaries may gather information about the victim's network domain(s) that can be used during targeting."
+    },
+    "t1518": {
+        "name": "Software Discovery",
+        "description": "Adversaries may attempt to get a listing of software and software versions that are installed on a system or in a cloud environment."
+    },
+    "t1538": {
+        "name": "Cloud Service Dashboard",
+        "description": "An adversary may use a cloud service dashboard GUI with stolen credentials to gain useful information from an operational cloud environment, such as specific services, resources, and features."
+    },
+    "t1055.005": {
+        "name": "Thread Local Storage",
+        "description": "Adversaries may inject malicious code into processes via thread local storage (TLS) callbacks in order to evade process-based defenses as well as possibly elevate privileges."
+    },
+    "t1622": {
+        "name": "Debugger Evasion",
+        "description": "Adversaries may employ various means to detect and avoid debuggers."
+    },
+    "t1036.006": {
+        "name": "Space after Filename",
+        "description": "Adversaries can hide a program's true filetype by changing the extension of a file."
+    },
+    "t1547.007": {
+        "name": "Re-opened Applications",
+        "description": "Adversaries may modify plist files to automatically run an application when a user logs in."
+    },
+    "t1608.006": {
+        "name": "SEO Poisoning",
+        "description": "Adversaries may poison mechanisms that influence search engine optimization (SEO) to further lure staged capabilities towards potential victims."
+    },
+    "t1550.002": {
+        "name": "Pass the Hash",
+        "description": "Adversaries may \u201cpass the hash\u201d using stolen password hashes to move laterally within an environment, bypassing normal system access controls."
+    },
+    "t1052": {
+        "name": "Exfiltration Over Physical Medium",
+        "description": "Adversaries may attempt to exfiltrate data via a physical medium, such as a removable drive."
+    },
+    "t1574.002": {
+        "name": "DLL Side-Loading",
+        "description": "Adversaries may execute their own malicious payloads by side-loading DLLs."
+    },
+    "t1105": {
+        "name": "Ingress Tool Transfer",
+        "description": "Adversaries may transfer tools or other files from an external system into a compromised environment."
+    },
+    "t1216.002": {
+        "name": "SyncAppvPublishingServer",
+        "description": "Adversaries may abuse SyncAppvPublishingServer."
+    },
+    "t1098.002": {
+        "name": "Additional Email Delegate Permissions",
+        "description": "Adversaries may grant additional permission levels to maintain persistent access to an adversary-controlled email account."
+    },
+    "t1588.003": {
+        "name": "Code Signing Certificates",
+        "description": "Adversaries may buy and/or steal code signing certificates that can be used during targeting."
+    },
+    "t1126": {
+        "name": "Network Share Connection Removal",
+        "description": "Adversaries may remove share connections that are no longer useful in order to clean up traces of their operation."
+    },
+    "t1648": {
+        "name": "Serverless Execution",
+        "description": "Adversaries may abuse serverless computing, integration, and automation services to execute arbitrary code in cloud environments."
+    },
+    "t1548.006": {
+        "name": "TCC Manipulation",
+        "description": "Adversaries can manipulate or abuse the Transparency, Consent, & Control (TCC) service or database to grant malicious executables elevated permissions."
+    },
+    "t1084": {
+        "name": "Windows Management Instrumentation Event Subscription",
+        "description": "Windows Management Instrumentation (WMI) can be used to install event filters, providers, consumers, and bindings that execute code when a defined event occurs."
+    },
+    "t1160": {
+        "name": "Launch Daemon",
+        "description": "Per Apple\u2019s developer documentation, when macOS and OS X boot up, launchd is run to finish system initialization."
+    },
+    "t1027.018": {
+        "name": "Invisible Unicode",
+        "description": "Adversaries may abuse invisible or non-printing Unicode characters to conceal malicious content within files, scripts, or text."
+    },
+    "t1055.008": {
+        "name": "Ptrace System Calls",
+        "description": "Adversaries may inject malicious code into processes via ptrace (process trace) system calls in order to evade process-based defenses as well as possibly elevate privileges."
+    },
+    "t1653": {
+        "name": "Power Settings",
+        "description": "Adversaries may impair a system's ability to hibernate, reboot, or shut down in order to extend access to infected machines."
+    },
+    "t1027.007": {
+        "name": "Dynamic API Resolution",
+        "description": "Adversaries may obfuscate then dynamically resolve API functions called by their malware in order to conceal malicious functionalities and impair defensive analysis."
+    },
+    "t1021.001": {
+        "name": "Remote Desktop Protocol",
+        "description": "Adversaries may use [Valid Accounts](https://attack."
+    },
+    "t1037.001": {
+        "name": "Logon Script (Windows)",
+        "description": "Adversaries may use Windows logon scripts automatically executed at logon initialization to establish persistence."
+    },
+    "t1055.015": {
+        "name": "ListPlanting",
+        "description": "Adversaries may abuse list-view controls to inject malicious code into hijacked processes in order to evade process-based defenses as well as possibly elevate privileges."
+    },
+    "t1665": {
+        "name": "Hide Infrastructure",
+        "description": "Adversaries may manipulate network traffic in order to hide and evade detection of their C2 infrastructure."
+    },
+    "t1484": {
+        "name": "Domain or Tenant Policy Modification",
+        "description": "Adversaries may modify the configuration settings of a domain or identity tenant to evade defenses and/or escalate privileges in centrally managed environments."
+    },
+    "t1220": {
+        "name": "XSL Script Processing",
+        "description": "Adversaries may bypass application control and obscure execution of code by embedding scripts inside XSL files."
+    },
+    "t1596.005": {
+        "name": "Scan Databases",
+        "description": "Adversaries may search within public scan databases for information about victims that can be used during targeting."
+    },
+    "t1564.001": {
+        "name": "Hidden Files and Directories",
+        "description": "Adversaries may set files and directories to be hidden to evade detection mechanisms."
+    },
+    "t1578.001": {
+        "name": "Create Snapshot",
+        "description": "An adversary may create a snapshot or data backup within a cloud account to evade defenses."
+    },
+    "t1591.001": {
+        "name": "Determine Physical Locations",
+        "description": "Adversaries may gather the victim's physical location(s) that can be used during targeting."
+    },
+    "t1137.002": {
+        "name": "Office Test",
+        "description": "Adversaries may abuse the Microsoft Office \"Office Test\" Registry key to obtain persistence on a compromised system."
+    },
+    "t1587": {
+        "name": "Develop Capabilities",
+        "description": "Adversaries may build capabilities that can be used during targeting."
+    },
+    "t1173": {
+        "name": "Dynamic Data Exchange",
+        "description": "Windows Dynamic Data Exchange (DDE) is a client-server protocol for one-time and/or continuous inter-process communication (IPC) between applications."
+    },
+    "t1003.003": {
+        "name": "NTDS",
+        "description": "Adversaries may attempt to access or create a copy of the Active Directory domain database in order to steal credential information, as well as obtain other information about domain members such as devices, users, and access rights."
+    },
+    "t1686.001": {
+        "name": "Cloud Firewall",
+        "description": "Adversaries may disable or modify a firewall within a cloud environment to bypass controls that limit access to cloud resources."
+    },
+    "t1602.001": {
+        "name": "SNMP (MIB Dump)",
+        "description": "Adversaries may target the Management Information Base (MIB) to collect and/or mine valuable information in a network managed using Simple Network Management Protocol (SNMP)."
+    },
+    "t1686": {
+        "name": "Disable or Modify System Firewall",
+        "description": "Adversaries may disable or modify host-based or network firewalls to impair defensive mechanisms and enable further action."
+    },
+    "t1001.002": {
+        "name": "Steganography",
+        "description": "Adversaries may use steganographic techniques to hide command and control traffic to make detection efforts more difficult."
+    },
+    "t1204.001": {
+        "name": "Malicious Link",
+        "description": "An adversary may rely upon a user clicking a malicious link in order to gain execution."
+    },
+    "t1550.001": {
+        "name": "Application Access Token",
+        "description": "Adversaries may use stolen application access tokens to bypass the typical authentication process and access restricted accounts, information, or services on remote systems."
+    },
+    "t1547.008": {
+        "name": "LSASS Driver",
+        "description": "Adversaries may modify or add LSASS drivers to obtain persistence on compromised systems."
+    },
+    "t1569.002": {
+        "name": "Service Execution",
+        "description": "Adversaries may abuse the Windows service control manager to execute malicious commands or payloads."
+    },
+    "t1078.004": {
+        "name": "Cloud Accounts",
+        "description": "Valid accounts in cloud environments may allow adversaries to perform actions to achieve Initial Access, Persistence, Privilege Escalation, or Defense Evasion."
+    },
+    "t1480.001": {
+        "name": "Environmental Keying",
+        "description": "Adversaries may environmentally key payloads or other features of malware to evade defenses and constraint execution to a specific target environment."
+    },
+    "t1008": {
+        "name": "Fallback Channels",
+        "description": "Adversaries may use fallback or alternate communication channels if the primary channel is compromised or inaccessible in order to maintain reliable command and control and to avoid data transfer thresholds."
+    },
+    "t1680": {
+        "name": "Local Storage Discovery",
+        "description": "Adversaries may enumerate local drives, disks, and/or volumes and their attributes like total or free space and volume serial number."
+    },
+    "t1564.004": {
+        "name": "NTFS File Attributes",
+        "description": "Adversaries may use NTFS file attributes to hide their malicious data in order to evade detection."
+    },
+    "t1558.003": {
+        "name": "Kerberoasting",
+        "description": "Adversaries may abuse a valid Kerberos ticket-granting ticket (TGT) or sniff network traffic to obtain a ticket-granting service (TGS) ticket that may be vulnerable to [Brute Force](https://attack."
+    },
+    "t1096": {
+        "name": "NTFS File Attributes",
+        "description": "Every New Technology File System (NTFS) formatted partition contains a Master File Table (MFT) that maintains a record for every file/directory on the partition."
+    },
+    "t1003.006": {
+        "name": "DCSync",
+        "description": "Adversaries may attempt to access credentials and other sensitive information by abusing a Windows Domain Controller's application programming interface (API)(Citation: Microsoft DRSR Dec 2017) (Citation: Microsoft GetNCCChanges) (Citation: Samba DRSUAPI) (Citation: Wine API samlib."
+    },
+    "t1124": {
+        "name": "System Time Discovery",
+        "description": "An adversary may gather the system time and/or time zone settings from a local or remote system."
+    },
+    "t1053.002": {
+        "name": "At",
+        "description": "Adversaries may abuse the [at](https://attack."
+    },
+    "t1035": {
+        "name": "Service Execution",
+        "description": "Adversaries may execute a binary, command, or script via a method that interacts with Windows services, such as the Service Control Manager."
+    },
+    "t1055.001": {
+        "name": "Dynamic-link Library Injection",
+        "description": "Adversaries may inject dynamic-link libraries (DLLs) into processes in order to evade process-based defenses as well as possibly elevate privileges."
+    },
+    "t1086": {
+        "name": "PowerShell",
+        "description": "PowerShell is a powerful interactive command-line interface and scripting environment included in the Windows operating system."
+    },
+    "t1588.005": {
+        "name": "Exploits",
+        "description": "Adversaries may buy, steal, or download exploits that can be used during targeting."
+    },
+    "t1556": {
+        "name": "Modify Authentication Process",
+        "description": "Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts."
+    },
+    "t1546.017": {
+        "name": "Udev Rules",
+        "description": "Adversaries may maintain persistence through executing malicious content triggered using udev rules."
+    },
+    "t1056.004": {
+        "name": "Credential API Hooking",
+        "description": "Adversaries may hook into Windows application programming interface (API) functions and Linux system functions to collect user credentials."
+    },
+    "t1495": {
+        "name": "Firmware Corruption",
+        "description": "Adversaries may overwrite or corrupt the flash memory contents of system BIOS or other firmware in devices attached to a system in order to render them inoperable or unable to boot, thus denying the availability to use the devices and/or the system."
+    },
+    "t1490": {
+        "name": "Inhibit System Recovery",
+        "description": "Adversaries may delete or remove built-in data and turn off services designed to aid in the recovery of a corrupted system to prevent recovery."
+    },
+    "t1546.007": {
+        "name": "Netsh Helper DLL",
+        "description": "Adversaries may establish persistence by executing malicious content triggered by Netsh Helper DLLs."
+    },
+    "t1566.003": {
+        "name": "Spearphishing via Service",
+        "description": "Adversaries may send spearphishing messages via third-party services in an attempt to gain access to victim systems."
+    },
+    "t1090.001": {
+        "name": "Internal Proxy",
+        "description": "Adversaries may use an internal proxy to direct command and control traffic between two or more systems in a compromised environment."
+    },
+    "t1216": {
+        "name": "System Script Proxy Execution",
+        "description": "Adversaries may use trusted scripts, often signed with certificates, to proxy the execution of malicious files."
+    },
+    "t1094": {
+        "name": "Custom Command and Control Protocol",
+        "description": "Adversaries may communicate using a custom command and control protocol instead of encapsulating commands/data in an existing [Application Layer Protocol](https://attack."
+    },
+    "t1102.001": {
+        "name": "Dead Drop Resolver",
+        "description": "Adversaries may use an existing, legitimate external Web service to host information that points to additional command and control (C2) infrastructure."
+    },
+    "t1118": {
+        "name": "InstallUtil",
+        "description": "InstallUtil is a command-line utility that allows for installation and uninstallation of resources by executing specific installer components specified in ."
+    },
+    "t1001.001": {
+        "name": "Junk Data",
+        "description": "Adversaries may add junk data to protocols used for command and control to make detection more difficult."
+    },
+    "t1598.001": {
+        "name": "Spearphishing Service",
+        "description": "Adversaries may send spearphishing messages via third-party services to elicit sensitive information that can be used during targeting."
+    },
+    "t1043": {
+        "name": "Commonly Used Port",
+        "description": "**This technique has been deprecated."
+    },
+    "t1505.006": {
+        "name": "vSphere Installation Bundles",
+        "description": "Adversaries may abuse vSphere Installation Bundles (VIBs) to establish persistent access to ESXi hypervisors."
+    },
+    "t1552.007": {
+        "name": "Container API",
+        "description": "Adversaries may gather credentials via APIs within a containers environment."
+    },
+    "t1584.001": {
+        "name": "Domains",
+        "description": "Adversaries may hijack domains and/or subdomains that can be used during targeting."
+    },
+    "t1505.001": {
+        "name": "SQL Stored Procedures",
+        "description": "Adversaries may abuse SQL stored procedures to establish persistent access to systems."
+    },
+    "t1556.004": {
+        "name": "Network Device Authentication",
+        "description": "Adversaries may use [Patch System Image](https://attack."
+    },
+    "t1561.001": {
+        "name": "Disk Content Wipe",
+        "description": "Adversaries may erase the contents of storage devices on specific systems or in large numbers in a network to interrupt availability to system and network resources."
+    },
+    "t1213.005": {
+        "name": "Messaging Applications",
+        "description": "Adversaries may leverage chat and messaging applications, such as Microsoft Teams, Google Chat, and Slack, to mine valuable information."
+    },
+    "t1048.003": {
+        "name": "Exfiltration Over Unencrypted Non-C2 Protocol",
+        "description": "Adversaries may steal data by exfiltrating it over an un-encrypted network protocol other than that of the existing command and control channel."
+    },
+    "t1027.015": {
+        "name": "Compression",
+        "description": "Adversaries may use compression to obfuscate their payloads or files."
+    },
+    "t1574.004": {
+        "name": "Dylib Hijacking",
+        "description": "Adversaries may execute their own payloads by placing a malicious dynamic library (dylib) with an expected name in a path a victim application searches at runtime."
+    },
+    "t1601.002": {
+        "name": "Downgrade System Image",
+        "description": "Adversaries may install an older version of the operating system of a network device to weaken security."
+    },
+    "t1684.002": {
+        "name": "Email Spoofing",
+        "description": "Adversaries may fake, or spoof, a sender\u2019s identity by modifying the value of relevant email headers in order to establish contact with victims under false pretenses."
+    },
+    "t1078.003": {
+        "name": "Local Accounts",
+        "description": "Adversaries may obtain and abuse credentials of a local account as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion."
+    },
+    "t1669": {
+        "name": "Wi-Fi Networks",
+        "description": "Adversaries may gain initial access to target systems by connecting to wireless networks."
+    },
+    "t1211": {
+        "name": "Exploitation for Stealth",
+        "description": "Adversaries may exploit vulnerabilities to evade detection by hiding activity, suppressing logging, or operating within trusted or unmonitored components."
+    },
+    "t1127": {
+        "name": "Trusted Developer Utilities Proxy Execution",
+        "description": "Adversaries may take advantage of trusted developer utilities to proxy execution of malicious payloads."
+    },
+    "t1529": {
+        "name": "System Shutdown/Reboot",
+        "description": "Adversaries may shutdown/reboot systems to interrupt access to, or aid in the destruction of, those systems."
+    },
+    "t1218.014": {
+        "name": "MMC",
+        "description": "Adversaries may abuse mmc."
+    },
+    "t1564.010": {
+        "name": "Process Argument Spoofing",
+        "description": "Adversaries may attempt to hide process command-line arguments by overwriting process memory."
+    },
+    "t1077": {
+        "name": "Windows Admin Shares",
+        "description": "Windows systems have hidden network shares that are accessible only to administrators and provide the ability for remote file copy and other administrative functions."
+    },
+    "t1574.012": {
+        "name": "COR_PROFILER",
+        "description": "Adversaries may leverage the COR_PROFILER environment variable to hijack the execution flow of programs that load the ."
+    }
+}
